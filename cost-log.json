@@ -2,36 +2,6 @@
   "entries": [
     {
       "script": "division-posts",
-      "timestamp": "2026-10-24T18:01:17.489Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-24T18:30:45.642Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-24T19:35:16.611Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-posts",
       "timestamp": "2026-10-24T20:31:18.215Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
@@ -9773,6 +9743,16 @@
     {
       "script": "division-posts",
       "timestamp": "2026-11-28T18:01:06.125Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-11-28T20:30:56.846Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
