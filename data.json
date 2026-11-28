@@ -1,26 +1,16 @@
 {
-  "scrapedAt": "2026-11-28T16:31:02.532Z",
+  "scrapedAt": "2026-11-28T17:30:56.464Z",
   "nextFixture": {
-    "date": "Sat 28/11/26",
-    "opposition": "Stafford Town",
-    "opponentUrl": "clubpage.php?id=182",
-    "homeAway": "A",
+    "date": "Sat 12/12/26",
+    "opposition": "Barnton",
+    "opponentUrl": "clubpage.php?id=266",
+    "homeAway": "H",
     "kickoff": "15:00",
     "score": null,
     "scorers": null,
     "competitionNote": null
   },
   "nextFixtures": [
-    {
-      "date": "Sat 28/11/26",
-      "opposition": "Stafford Town",
-      "opponentUrl": "clubpage.php?id=182",
-      "homeAway": "A",
-      "kickoff": "15:00",
-      "score": null,
-      "scorers": null,
-      "competitionNote": null
-    },
     {
       "date": "Sat 12/12/26",
       "opposition": "Barnton",
@@ -60,19 +50,39 @@
       "score": null,
       "scorers": null,
       "competitionNote": null
+    },
+    {
+      "date": "Sat 02/01/27",
+      "opposition": "Allscott Heath",
+      "opponentUrl": "clubpage.php?id=816",
+      "homeAway": "A",
+      "kickoff": "15:00",
+      "score": null,
+      "scorers": null,
+      "competitionNote": null
     }
   ],
   "lastResult": {
-    "date": "Sat 21/11/26",
-    "opposition": "Shawbury United",
-    "opponentUrl": "clubpage.php?id=792",
-    "homeAway": "H",
+    "date": "Sat 28/11/26",
+    "opposition": "Stafford Town",
+    "opponentUrl": "clubpage.php?id=182",
+    "homeAway": "A",
     "kickoff": "15:00",
-    "score": "W 3-0",
-    "scorers": "Robbie Hatton (4) Robbie Hatton (57) Matthew Birchall (76)",
+    "score": "W 2-0",
+    "scorers": "Alfie Carmichael (12) Matthew Birchall (25)",
     "competitionNote": null
   },
   "lastResults": [
+    {
+      "date": "Sat 28/11/26",
+      "opposition": "Stafford Town",
+      "opponentUrl": "clubpage.php?id=182",
+      "homeAway": "A",
+      "kickoff": "15:00",
+      "score": "W 2-0",
+      "scorers": "Alfie Carmichael (12) Matthew Birchall (25)",
+      "competitionNote": null
+    },
     {
       "date": "Sat 21/11/26",
       "opposition": "Shawbury United",
@@ -92,16 +102,6 @@
       "score": "W 7-1",
       "scorers": "Kyle Foley (38) Kyle Foley (44) Alfie Carmichael (47) Kyle Foley (49) Alfie Carmichael (57) Mason Wilson (86) Matthew Birchall (90)",
       "competitionNote": "The Edward Case Cup 2 S"
-    },
-    {
-      "date": "Sat 07/11/26",
-      "opposition": "Telford Town",
-      "opponentUrl": "clubpage.php?id=881",
-      "homeAway": "A",
-      "kickoff": "15:00",
-      "score": "W 6-0",
-      "scorers": "Kyle Foley (8) Kyle Foley (13) Kieran OConnell (30) Kyle Foley (65) Matthew Birchall (79) Robbie Hatton (83)",
-      "competitionNote": null
     }
   ],
   "allFixtures": [
@@ -331,8 +331,8 @@
       "opponentUrl": "clubpage.php?id=182",
       "homeAway": "A",
       "kickoff": "15:00",
-      "score": null,
-      "scorers": null,
+      "score": "W 2-0",
+      "scorers": "Alfie Carmichael (12) Matthew Birchall (25)",
       "competitionNote": null
     },
     {

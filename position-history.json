@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T17:30:54.996Z",
+  "generatedAt": "2026-11-28T17:30:57.927Z",
   "history": [
     {
       "gamesPlayed": 1,
@@ -204,6 +204,18 @@
       "cumGoalsFor": 47,
       "cumGoalsAgainst": 22,
       "cumGoalDifference": 25
+    },
+    {
+      "gamesPlayed": 18,
+      "date": "Sat 28/11/26",
+      "opponent": "Stafford Town",
+      "position": 1,
+      "points": 40,
+      "gameGoalsFor": 0,
+      "gameGoalsAgainst": 2,
+      "cumGoalsFor": 49,
+      "cumGoalsAgainst": 22,
+      "cumGoalDifference": 27
     }
   ]
 }
