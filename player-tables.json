@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:31:00.370Z",
+  "generatedAt": "2026-11-30T18:31:06.556Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -10,39 +10,33 @@
     },
     {
       "rank": "-",
-      "player": "Rio Tetsell",
-      "club": "Wednesfield Community",
-      "total": "16"
+      "player": "Sam Lynch",
+      "club": "Stafford Town",
+      "total": "18"
     },
     {
-      "rank": "-",
-      "player": "Jack Grimshaw",
-      "club": "Telford Town",
-      "total": "16"
-    },
-    {
-      "rank": "4",
-      "player": "Gregory Hall (GK)",
-      "club": "Sandbach United",
-      "total": "16"
-    },
-    {
-      "rank": "-",
-      "player": "Stanley Amos (GK)",
-      "club": "Wolverhampton Casuals",
+      "rank": "3",
+      "player": "Ryan Taylor (GK)",
+      "club": "Barnton",
       "total": "14"
     },
     {
       "rank": "-",
-      "player": "Macaulay Eyre",
-      "club": "New Mills",
-      "total": "15"
+      "player": "Joshua Wilson",
+      "club": "Stafford Town",
+      "total": "18"
+    },
+    {
+      "rank": "-",
+      "player": "Gregory Hall (GK)",
+      "club": "Sandbach United",
+      "total": "18"
     },
     {
       "rank": "-",
       "player": "De Quarnai Williams",
       "club": "AFC Bridgnorth",
-      "total": "13"
+      "total": "15"
     },
     {
       "rank": "-",
@@ -52,45 +46,117 @@
     },
     {
       "rank": "-",
+      "player": "Trayvon Powell",
+      "club": "AFC Bridgnorth",
+      "total": "15"
+    },
+    {
+      "rank": "-",
+      "player": "Rio Tetsell",
+      "club": "Wednesfield Community",
+      "total": "17"
+    },
+    {
+      "rank": "-",
       "player": "Jayden Kirk",
       "club": "Wolverhampton Casuals",
       "total": "13"
     },
     {
       "rank": "-",
-      "player": "Sam Lynch",
+      "player": "Callum Parker",
       "club": "Stafford Town",
-      "total": "16"
+      "total": "18"
     },
     {
-      "rank": "11",
-      "player": "Ryan Taylor (GK)",
+      "rank": "-",
+      "player": "Matthew Beech",
+      "club": "Stafford Town",
+      "total": "17"
+    },
+    {
+      "rank": "13",
+      "player": "Harvey Evans",
+      "club": "AFC Bridgnorth",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Daniel Clarkson",
+      "club": "Stafford Town",
+      "total": "17"
+    },
+    {
+      "rank": "-",
+      "player": "Daniel Cooper (GK)",
+      "club": "Stafford Town",
+      "total": "18"
+    },
+    {
+      "rank": "-",
+      "player": "Stanley Amos (GK)",
+      "club": "Wolverhampton Casuals",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Nehemia Zazi",
+      "club": "AFC Bridgnorth",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Jordan Sherlock",
       "club": "Barnton",
       "total": "13"
     },
     {
       "rank": "-",
+      "player": "Harry Watson",
+      "club": "Barnton",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Jack Grimshaw",
+      "club": "Telford Town",
+      "total": "16"
+    },
+    {
+      "rank": "-",
+      "player": "Sam Preece",
+      "club": "AFC Bridgnorth",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Thomas Stanton",
+      "club": "Barnton",
+      "total": "14"
+    },
+    {
+      "rank": "23",
+      "player": "Robbie Hatton",
+      "club": "Sandbach United",
+      "total": "18"
+    },
+    {
+      "rank": "-",
       "player": "Luke Roscoe",
       "club": "Cheadle Heath Nomads",
-      "total": "18"
+      "total": "19"
     },
     {
       "rank": "-",
       "player": "Lawson Birch",
       "club": "Wednesfield Community",
-      "total": "15"
-    },
-    {
-      "rank": "-",
-      "player": "Joshua Wilson",
-      "club": "Stafford Town",
       "total": "16"
     },
     {
       "rank": "-",
       "player": "Jordyn Fitton",
       "club": "Alsager Town",
-      "total": "15"
+      "total": "16"
     },
     {
       "rank": "-",
@@ -112,15 +178,9 @@
     },
     {
       "rank": "-",
-      "player": "Godfred Summerville",
-      "club": "Telford Town",
-      "total": "14"
-    },
-    {
-      "rank": "-",
       "player": "George Colville",
       "club": "Cheadle Heath Nomads",
-      "total": "18"
+      "total": "19"
     },
     {
       "rank": "-",
@@ -132,7 +192,19 @@
       "rank": "-",
       "player": "Samuel Fleming",
       "club": "Brereton Social",
-      "total": "16"
+      "total": "17"
+    },
+    {
+      "rank": "-",
+      "player": "Mitchell Evans",
+      "club": "AFC Bridgnorth",
+      "total": "14"
+    },
+    {
+      "rank": "-",
+      "player": "Macaulay Eyre",
+      "club": "New Mills",
+      "total": "15"
     },
     {
       "rank": "-",
@@ -144,55 +216,25 @@
       "rank": "-",
       "player": "Joshua Maris",
       "club": "Crewe",
-      "total": "15"
-    },
-    {
-      "rank": "-",
-      "player": "Harry Watson",
-      "club": "Barnton",
-      "total": "13"
-    },
-    {
-      "rank": "-",
-      "player": "Callum James White",
-      "club": "Brereton Social",
       "total": "16"
     },
     {
       "rank": "-",
-      "player": "Trayvon Powell",
-      "club": "AFC Bridgnorth",
-      "total": "13"
-    },
-    {
-      "rank": "-",
-      "player": "Callum Parker",
+      "player": "Eshan Greer",
       "club": "Stafford Town",
       "total": "16"
-    },
-    {
-      "rank": "-",
-      "player": "Matthew Beech",
-      "club": "Stafford Town",
-      "total": "15"
     },
     {
       "rank": "-",
       "player": "Finlay Murray",
       "club": "Wednesfield Community",
-      "total": "15"
+      "total": "16"
     },
     {
       "rank": "-",
       "player": "Chigozie Ewelike",
       "club": "Cheadle Heath Nomads",
-      "total": "16"
-    },
-    {
-      "rank": "-",
-      "player": "Archie Ellams",
-      "club": "Foley Meir",
-      "total": "14"
+      "total": "17"
     }
   ],
   "goalscorers": [

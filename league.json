@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-30T17:30:58.833Z",
+  "scrapedAt": "2026-11-30T18:31:04.667Z",
   "division": "First Division South",
   "standings": [
     {
@@ -124,7 +124,7 @@
     },
     {
       "position": 9,
-      "team": "Dawley Town",
+      "team": "Dawley Town *",
       "played": "17",
       "won": "7",
       "drawn": "4",
@@ -132,10 +132,10 @@
       "for": "35",
       "against": "32",
       "goalDifference": "3",
-      "points": "25",
+      "points": "24",
       "clubUrl": "clubpage.php?id=635",
-      "form": "WLWWDW",
-      "formIncludesCup": false
+      "form": null,
+      "formIncludesCup": true
     },
     {
       "position": 10,
