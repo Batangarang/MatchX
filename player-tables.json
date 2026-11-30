@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:31:01.621Z",
+  "generatedAt": "2026-11-30T10:31:10.999Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -282,6 +282,12 @@
     },
     {
       "rank": "-",
+      "player": "Matthew Birchall",
+      "club": "Sandbach United",
+      "total": "7"
+    },
+    {
+      "rank": "-",
       "player": "George Cross",
       "club": "Allscott Heath",
       "total": "6"
@@ -299,7 +305,7 @@
       "total": "4"
     },
     {
-      "rank": "18",
+      "rank": "19",
       "player": "Chigozie Ewelike",
       "club": "Cheadle Heath Nomads",
       "total": "7"
@@ -309,12 +315,6 @@
       "player": "Eshan Greer",
       "club": "Stafford Town",
       "total": "7"
-    },
-    {
-      "rank": "-",
-      "player": "Matthew Birchall",
-      "club": "Sandbach United",
-      "total": "6"
     },
     {
       "rank": "21",
@@ -427,7 +427,19 @@
       "total": "5"
     },
     {
-      "rank": "5",
+      "rank": "-",
+      "player": "Saul Shotton",
+      "club": "Sandbach United",
+      "total": "5"
+    },
+    {
+      "rank": "6",
+      "player": "Harley Renshaw",
+      "club": "AFC Knowsley",
+      "total": "4"
+    },
+    {
+      "rank": "-",
       "player": "Jordan Deer",
       "club": "Ashville",
       "total": "4"
@@ -458,12 +470,6 @@
     },
     {
       "rank": "-",
-      "player": "Saul Shotton",
-      "club": "Sandbach United",
-      "total": "4"
-    },
-    {
-      "rank": "-",
       "player": "Jack Boswell",
       "club": "Shawbury United",
       "total": "4"
@@ -487,15 +493,9 @@
       "total": "4"
     },
     {
-      "rank": "15",
+      "rank": "16",
       "player": "Mitchell Evans",
       "club": "AFC Bridgnorth",
-      "total": "3"
-    },
-    {
-      "rank": "-",
-      "player": "Harley Renshaw",
-      "club": "AFC Knowsley",
       "total": "3"
     },
     {
