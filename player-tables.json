@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:30:58.230Z",
+  "generatedAt": "2026-12-01T23:31:01.735Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -300,12 +300,18 @@
     },
     {
       "rank": "-",
+      "player": "Callum Knowles",
+      "club": "Wolverhampton Casuals",
+      "total": "5"
+    },
+    {
+      "rank": "-",
       "player": "Joshua Maris",
       "club": "Crewe",
       "total": "3"
     },
     {
-      "rank": "12",
+      "rank": "13",
       "player": "Robbie Hatton",
       "club": "Sandbach United",
       "total": "9"
@@ -341,13 +347,13 @@
       "total": "4"
     },
     {
-      "rank": "-",
-      "player": "Callum Knowles",
-      "club": "Wolverhampton Casuals",
-      "total": "4"
+      "rank": "19",
+      "player": "Thomas Stanton",
+      "club": "Barnton",
+      "total": "7"
     },
     {
-      "rank": "19",
+      "rank": "-",
       "player": "Chigozie Ewelike",
       "club": "Cheadle Heath Nomads",
       "total": "7"
@@ -359,7 +365,7 @@
       "total": "7"
     },
     {
-      "rank": "21",
+      "rank": "22",
       "player": "Kieran OConnell",
       "club": "Sandbach United",
       "total": "7"
@@ -368,12 +374,6 @@
       "rank": "-",
       "player": "Sam Preece",
       "club": "AFC Bridgnorth",
-      "total": "6"
-    },
-    {
-      "rank": "-",
-      "player": "Thomas Stanton",
-      "club": "Barnton",
       "total": "6"
     },
     {
