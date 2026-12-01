@@ -2,126 +2,6 @@
   "entries": [
     {
       "script": "division-scores",
-      "timestamp": "2026-10-27T19:45:42.641Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 1561,
-      "outputTokens": 104,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0016
-    },
-    {
-      "script": "division-posts",
-      "timestamp": "2026-10-27T20:01:14.544Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T20:15:41.178Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2204,
-      "outputTokens": 382,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0031
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T20:31:00.080Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2359,
-      "outputTokens": 505,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0037
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T20:45:41.945Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2415,
-      "outputTokens": 470,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0036
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-27T20:50:25.259Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T21:01:06.859Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2477,
-      "outputTokens": 410,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0034
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T21:11:07.247Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2646,
-      "outputTokens": 491,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0038
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T21:25:36.759Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2811,
-      "outputTokens": 501,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.004
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T21:35:37.546Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2867,
-      "outputTokens": 536,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0042
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-27T21:45:49.966Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 3034,
-      "outputTokens": 552,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0043
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-27T21:50:25.904Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
       "timestamp": "2026-10-27T22:01:07.203Z",
       "getxapiCalls": 2,
       "claudeCalls": 0,
@@ -9183,6 +9063,16 @@
     {
       "script": "division-posts",
       "timestamp": "2026-12-01T19:31:06.390Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-12-01T22:01:06.641Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
