@@ -1,10 +1,10 @@
 {
-  "scrapedAt": "2026-12-01T20:31:48.350Z",
+  "scrapedAt": "2026-12-02T17:31:45.034Z",
   "clubs": {
     "Wolverhampton Casuals": {
       "clubUrl": "clubpage.php?id=73",
       "form": "WWWWWW",
-      "leagueGamesPlayed": 15
+      "leagueGamesPlayed": 16
     },
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
@@ -23,13 +23,13 @@
     },
     "Bilston Town": {
       "clubUrl": "clubpage.php?id=355",
-      "form": "WLDLWW",
-      "leagueGamesPlayed": 15
+      "form": "DWLDLW",
+      "leagueGamesPlayed": 16
     },
     "Barnton": {
       "clubUrl": "clubpage.php?id=266",
-      "form": "WWDWWW",
-      "leagueGamesPlayed": 17
+      "form": "WWWDWW",
+      "leagueGamesPlayed": 18
     },
     "Allscott Heath": {
       "clubUrl": "clubpage.php?id=816",
@@ -43,8 +43,8 @@
     },
     "New Mills": {
       "clubUrl": "clubpage.php?id=91",
-      "form": "LLWLDW",
-      "leagueGamesPlayed": 19
+      "form": "LLLWLD",
+      "leagueGamesPlayed": 20
     },
     "Brereton Social": {
       "clubUrl": "clubpage.php?id=459",
@@ -61,20 +61,20 @@
       "form": "LLDDWW",
       "leagueGamesPlayed": 21
     },
+    "Market Drayton Town": {
+      "clubUrl": "clubpage.php?id=224",
+      "form": "DLWLLD",
+      "leagueGamesPlayed": 19
+    },
     "Crewe": {
       "clubUrl": "clubpage.php?id=591",
       "form": "WLLWLW",
       "leagueGamesPlayed": 18
     },
-    "Market Drayton Town": {
-      "clubUrl": "clubpage.php?id=224",
-      "form": "LWLLDL",
-      "leagueGamesPlayed": 18
-    },
     "Wednesfield Community": {
       "clubUrl": "clubpage.php?id=191",
-      "form": "LDLLDL",
-      "leagueGamesPlayed": 18
+      "form": "LLDLLD",
+      "leagueGamesPlayed": 19
     },
     "Foley Meir": {
       "clubUrl": "clubpage.php?id=898",
