@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "script": "recap-preview",
-      "timestamp": "2026-10-28T00:01:02.566Z",
-      "getxapiCalls": 0,
-      "claudeCalls": 1,
-      "inputTokens": 2652,
-      "outputTokens": 444,
-      "xCostGBP": 0,
-      "aiCostGBP": 0.0037
-    },
-    {
       "script": "x-posts",
       "timestamp": "2026-10-28T02:55:25.963Z",
       "getxapiCalls": 1,
@@ -8999,6 +8989,16 @@
       "outputTokens": 382,
       "xCostGBP": 0,
       "aiCostGBP": 0.0033
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-12-02T02:30:56.765Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
     }
   ]
 }
