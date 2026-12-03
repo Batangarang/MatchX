@@ -2,66 +2,6 @@
   "entries": [
     {
       "script": "division-posts",
-      "timestamp": "2026-10-29T15:01:25.538Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-29T15:30:49.005Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-29T16:35:19.460Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-29T17:35:21.332Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "recap-preview",
-      "timestamp": "2026-10-29T18:01:03.738Z",
-      "getxapiCalls": 0,
-      "claudeCalls": 1,
-      "inputTokens": 2687,
-      "outputTokens": 403,
-      "xCostGBP": 0,
-      "aiCostGBP": 0.0035
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-29T18:35:21.439Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-posts",
       "timestamp": "2026-10-29T19:31:15.794Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
@@ -8693,6 +8633,16 @@
     {
       "script": "division-posts",
       "timestamp": "2026-12-03T14:31:03.164Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-12-03T19:01:13.852Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
