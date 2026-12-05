@@ -2,146 +2,6 @@
   "entries": [
     {
       "script": "division-scores",
-      "timestamp": "2026-10-31T11:01:25.466Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 1,
-      "inputTokens": 3180,
-      "outputTokens": 786,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0.0053
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T11:15:59.474Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-31T11:25:18.550Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T11:31:19.161Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T11:46:12.387Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T12:01:23.186Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T12:16:01.688Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-10-31T12:25:22.509Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T12:31:18.857Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 1,
-      "inputTokens": 3244,
-      "outputTokens": 786,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0.0054
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-10-31T12:35:31.256Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-10-31T12:40:38.825Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
-      "timestamp": "2026-10-31T12:46:18.626Z",
-      "getxapiCalls": 18,
-      "claudeCalls": 1,
-      "inputTokens": 3384,
-      "outputTokens": 786,
-      "xCostGBP": 0.0135,
-      "aiCostGBP": 0.0055
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-10-31T12:50:39.275Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-10-31T12:55:30.588Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-scores",
       "timestamp": "2026-10-31T13:01:18.736Z",
       "getxapiCalls": 18,
       "claudeCalls": 0,
@@ -8333,6 +8193,16 @@
     {
       "script": "division-posts",
       "timestamp": "2026-12-05T10:30:57.050Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-12-05T13:01:03.534Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
