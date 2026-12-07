@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:30:56.075Z",
+  "generatedAt": "2026-12-07T12:30:58.618Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -264,6 +264,12 @@
     },
     {
       "rank": "-",
+      "player": "Callum Parker",
+      "club": "Stafford Town",
+      "total": "12"
+    },
+    {
+      "rank": "-",
       "player": "Harry Dixon",
       "club": "Bilston Town",
       "total": "11"
@@ -281,19 +287,19 @@
       "total": "10"
     },
     {
-      "rank": "8",
+      "rank": "-",
       "player": "Nehemia Zazi",
       "club": "AFC Bridgnorth",
-      "total": "8"
-    },
-    {
-      "rank": "9",
-      "player": "Callum Parker",
-      "club": "Stafford Town",
-      "total": "10"
+      "total": "9"
     },
     {
       "rank": "10",
+      "player": "Joshua Maris",
+      "club": "Crewe",
+      "total": "5"
+    },
+    {
+      "rank": "11",
       "player": "Jordan Crump",
       "club": "Bilston Town",
       "total": "9"
@@ -303,12 +309,6 @@
       "player": "Callum Knowles",
       "club": "Wolverhampton Casuals",
       "total": "5"
-    },
-    {
-      "rank": "-",
-      "player": "Joshua Maris",
-      "club": "Crewe",
-      "total": "3"
     },
     {
       "rank": "13",
@@ -366,6 +366,12 @@
     },
     {
       "rank": "22",
+      "player": "Benjamin Summers",
+      "club": "Allscott Heath",
+      "total": "7"
+    },
+    {
+      "rank": "-",
       "player": "Kieran OConnell",
       "club": "Sandbach United",
       "total": "7"
@@ -407,13 +413,7 @@
       "total": "3"
     },
     {
-      "rank": "29",
-      "player": "Benjamin Summers",
-      "club": "Allscott Heath",
-      "total": "6"
-    },
-    {
-      "rank": "-",
+      "rank": "30",
       "player": "Fraser Geddes",
       "club": "Alsager Town",
       "total": "6"
@@ -464,6 +464,12 @@
     },
     {
       "rank": "-",
+      "player": "Jordan Deer",
+      "club": "Ashville",
+      "total": "5"
+    },
+    {
+      "rank": "-",
       "player": "Ross Jones",
       "club": "Dawley Town",
       "total": "5"
@@ -475,15 +481,15 @@
       "total": "5"
     },
     {
-      "rank": "6",
-      "player": "Harley Renshaw",
-      "club": "AFC Knowsley",
-      "total": "4"
+      "rank": "-",
+      "player": "Jack Boswell",
+      "club": "Shawbury United",
+      "total": "5"
     },
     {
-      "rank": "-",
-      "player": "Jordan Deer",
-      "club": "Ashville",
+      "rank": "8",
+      "player": "Harley Renshaw",
+      "club": "AFC Knowsley",
       "total": "4"
     },
     {
@@ -512,12 +518,6 @@
     },
     {
       "rank": "-",
-      "player": "Jack Boswell",
-      "club": "Shawbury United",
-      "total": "4"
-    },
-    {
-      "rank": "-",
       "player": "Daniel Clarkson",
       "club": "Stafford Town",
       "total": "4"
@@ -526,6 +526,12 @@
       "rank": "-",
       "player": "Daniel Cooper",
       "club": "Stafford Town",
+      "total": "4"
+    },
+    {
+      "rank": "-",
+      "player": "Rhyce Brown",
+      "club": "Telford Town",
       "total": "4"
     },
     {
@@ -541,7 +547,7 @@
       "total": "4"
     },
     {
-      "rank": "17",
+      "rank": "18",
       "player": "Mitchell Evans",
       "club": "AFC Bridgnorth",
       "total": "3"
@@ -608,6 +614,12 @@
     },
     {
       "rank": "-",
+      "player": "Joshua Maris",
+      "club": "Crewe",
+      "total": "3"
+    },
+    {
+      "rank": "-",
       "player": "Archie Ellams",
       "club": "Foley Meir",
       "total": "3"
@@ -626,6 +638,12 @@
     },
     {
       "rank": "-",
+      "player": "Shaun Rowley",
+      "club": "Market Drayton Town",
+      "total": "3"
+    },
+    {
+      "rank": "-",
       "player": "Callum Jakovlevs",
       "club": "New Mills",
       "total": "3"
@@ -640,12 +658,6 @@
       "rank": "-",
       "player": "Eshan Greer",
       "club": "Stafford Town",
-      "total": "3"
-    },
-    {
-      "rank": "-",
-      "player": "Rhyce Brown",
-      "club": "Telford Town",
       "total": "3"
     },
     {
