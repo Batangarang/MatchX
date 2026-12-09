@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-09T21:30:54.203Z",
+  "scrapedAt": "2026-12-09T22:30:54.345Z",
   "division": "First Division South",
   "standings": [
     {
@@ -34,6 +34,21 @@
     },
     {
       "position": 3,
+      "team": "Bilston Town",
+      "played": "18",
+      "won": "11",
+      "drawn": "4",
+      "lost": "3",
+      "for": "43",
+      "against": "18",
+      "goalDifference": "25",
+      "points": "37",
+      "clubUrl": "clubpage.php?id=355",
+      "form": "WDWLDL",
+      "formIncludesCup": false
+    },
+    {
+      "position": 4,
       "team": "Wolverhampton Casuals",
       "played": "16",
       "won": "12",
@@ -48,7 +63,7 @@
       "formIncludesCup": false
     },
     {
-      "position": 4,
+      "position": 5,
       "team": "Eccleshall",
       "played": "17",
       "won": "11",
@@ -63,7 +78,7 @@
       "formIncludesCup": false
     },
     {
-      "position": 5,
+      "position": 6,
       "team": "Stafford Town",
       "played": "19",
       "won": "10",
@@ -75,21 +90,6 @@
       "points": "35",
       "clubUrl": "clubpage.php?id=182",
       "form": "WLWLWD",
-      "formIncludesCup": false
-    },
-    {
-      "position": 6,
-      "team": "Bilston Town",
-      "played": "17",
-      "won": "10",
-      "drawn": "4",
-      "lost": "3",
-      "for": "39",
-      "against": "17",
-      "goalDifference": "22",
-      "points": "34",
-      "clubUrl": "clubpage.php?id=355",
-      "form": "WDWLDL",
       "formIncludesCup": false
     },
     {
@@ -155,13 +155,13 @@
     {
       "position": 11,
       "team": "Brereton Social",
-      "played": "18",
+      "played": "19",
       "won": "5",
       "drawn": "6",
-      "lost": "7",
-      "for": "21",
-      "against": "24",
-      "goalDifference": "-3",
+      "lost": "8",
+      "for": "22",
+      "against": "28",
+      "goalDifference": "-6",
       "points": "21",
       "clubUrl": "clubpage.php?id=459",
       "form": "LWWLDD",
