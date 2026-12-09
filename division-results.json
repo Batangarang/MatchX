@@ -1,14 +1,19 @@
 {
-  "scrapedAt": "2026-12-08T20:31:40.560Z",
+  "scrapedAt": "2026-12-09T17:31:28.169Z",
   "clubs": {
+    "AFC Bridgnorth": {
+      "clubUrl": "clubpage.php?id=936",
+      "form": "WWWLWW",
+      "leagueGamesPlayed": 19
+    },
     "Wolverhampton Casuals": {
       "clubUrl": "clubpage.php?id=73",
       "form": "LWWWWW",
       "leagueGamesPlayed": 17
     },
-    "AFC Bridgnorth": {
-      "clubUrl": "clubpage.php?id=936",
-      "form": "WWLWWD",
+    "Eccleshall": {
+      "clubUrl": "clubpage.php?id=30",
+      "form": "WDLWWW",
       "leagueGamesPlayed": 18
     },
     "Stafford Town": {
@@ -24,12 +29,7 @@
     "Barnton": {
       "clubUrl": "clubpage.php?id=266",
       "form": "WWWWDW",
-      "leagueGamesPlayed": 19
-    },
-    "Eccleshall": {
-      "clubUrl": "clubpage.php?id=30",
-      "form": "DLWWWW",
-      "leagueGamesPlayed": 17
+      "leagueGamesPlayed": 20
     },
     "Allscott Heath": {
       "clubUrl": "clubpage.php?id=816",
@@ -38,8 +38,8 @@
     },
     "New Mills": {
       "clubUrl": "clubpage.php?id=91",
-      "form": "WLLLWL",
-      "leagueGamesPlayed": 21
+      "form": "DWLLLW",
+      "leagueGamesPlayed": 22
     },
     "Dawley Town *": {
       "clubUrl": "clubpage.php?id=635",
@@ -59,7 +59,7 @@
     "Market Drayton Town": {
       "clubUrl": "clubpage.php?id=224",
       "form": "WDLWLL",
-      "leagueGamesPlayed": 20
+      "leagueGamesPlayed": 21
     },
     "Shawbury United": {
       "clubUrl": "clubpage.php?id=792",
@@ -83,18 +83,18 @@
     },
     "Alsager Town": {
       "clubUrl": "clubpage.php?id=3",
-      "form": "LLWDWL",
-      "leagueGamesPlayed": 20
+      "form": "DLLWDW",
+      "leagueGamesPlayed": 21
     },
     "Telford Town": {
       "clubUrl": "clubpage.php?id=881",
-      "form": "LWLLLL",
-      "leagueGamesPlayed": 18
+      "form": "LLWLLL",
+      "leagueGamesPlayed": 19
     },
     "Widnes Town": {
       "clubUrl": "clubpage.php?id=868",
-      "form": "LLDDLL",
-      "leagueGamesPlayed": 21
+      "form": "LLLDDL",
+      "leagueGamesPlayed": 22
     }
   }
 }
