@@ -1,10 +1,15 @@
 {
-  "scrapedAt": "2026-12-09T17:31:28.169Z",
+  "scrapedAt": "2026-12-10T14:31:29.803Z",
   "clubs": {
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
       "form": "WWWLWW",
       "leagueGamesPlayed": 19
+    },
+    "Bilston Town": {
+      "clubUrl": "clubpage.php?id=355",
+      "form": "WWDWLD",
+      "leagueGamesPlayed": 18
     },
     "Wolverhampton Casuals": {
       "clubUrl": "clubpage.php?id=73",
@@ -20,11 +25,6 @@
       "clubUrl": "clubpage.php?id=182",
       "form": "WLWLWD",
       "leagueGamesPlayed": 19
-    },
-    "Bilston Town": {
-      "clubUrl": "clubpage.php?id=355",
-      "form": "WDWLDL",
-      "leagueGamesPlayed": 17
     },
     "Barnton": {
       "clubUrl": "clubpage.php?id=266",
@@ -48,8 +48,8 @@
     },
     "Brereton Social": {
       "clubUrl": "clubpage.php?id=459",
-      "form": "LWWLDD",
-      "leagueGamesPlayed": 19
+      "form": "LLWWLD",
+      "leagueGamesPlayed": 20
     },
     "Crewe": {
       "clubUrl": "clubpage.php?id=591",
