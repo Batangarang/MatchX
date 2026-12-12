@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:30:57.927Z",
+  "generatedAt": "2026-12-12T17:31:07.988Z",
   "history": [
     {
       "gamesPlayed": 1,
@@ -216,6 +216,18 @@
       "cumGoalsFor": 49,
       "cumGoalsAgainst": 22,
       "cumGoalDifference": 27
+    },
+    {
+      "gamesPlayed": 19,
+      "date": "Sat 12/12/26",
+      "opponent": "Barnton",
+      "position": 1,
+      "points": 43,
+      "gameGoalsFor": 2,
+      "gameGoalsAgainst": 0,
+      "cumGoalsFor": 51,
+      "cumGoalsAgainst": 22,
+      "cumGoalDifference": 29
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:30:58.789Z",
+  "generatedAt": "2026-12-12T17:31:10.743Z",
   "games": [
     {
       "opponent": "Wednesfield Community",
@@ -60,14 +60,20 @@
       "score": "3-0",
       "attendance": 131,
       "date": "Sat 21/11/26"
+    },
+    {
+      "opponent": "Barnton",
+      "score": "2-0",
+      "attendance": 122,
+      "date": "Sat 12/12/26"
     }
   ],
-  "average": 165,
+  "average": 161,
   "lowest": {
-    "opponent": "Shawbury United",
-    "score": "3-0",
-    "attendance": 131,
-    "date": "Sat 21/11/26"
+    "opponent": "Barnton",
+    "score": "2-0",
+    "attendance": 122,
+    "date": "Sat 12/12/26"
   },
   "highest": {
     "opponent": "Alsager Town",
