@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:30:56.417Z",
+  "generatedAt": "2026-12-13T11:31:10.294Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -242,7 +242,7 @@
       "rank": "1",
       "player": "Nicky Parker",
       "club": "Eccleshall",
-      "total": "14"
+      "total": "15"
     },
     {
       "rank": "2",
@@ -293,33 +293,39 @@
       "total": "10"
     },
     {
-      "rank": "10",
+      "rank": "-",
       "player": "Joshua Maris",
       "club": "Crewe",
-      "total": "5"
+      "total": "6"
     },
     {
       "rank": "11",
       "player": "Callum Knowles",
       "club": "Wolverhampton Casuals",
-      "total": "5"
+      "total": "6"
     },
     {
       "rank": "12",
-      "player": "Jordan Crump",
-      "club": "Bilston Town",
-      "total": "9"
-    },
-    {
-      "rank": "13",
       "player": "Robbie Hatton",
       "club": "Sandbach United",
-      "total": "9"
+      "total": "10"
     },
     {
       "rank": "-",
       "player": "Jordan Deer",
       "club": "Ashville",
+      "total": "9"
+    },
+    {
+      "rank": "-",
+      "player": "Jordan Crump",
+      "club": "Bilston Town",
+      "total": "9"
+    },
+    {
+      "rank": "15",
+      "player": "Sam Preece",
+      "club": "AFC Bridgnorth",
       "total": "8"
     },
     {
@@ -336,8 +342,20 @@
     },
     {
       "rank": "-",
-      "player": "Matthew Birchall",
+      "player": "Matty Birchall",
       "club": "Sandbach United",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Sam Lynch",
+      "club": "Stafford Town",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Patryk Mazurkiewicz",
+      "club": "Stafford Town",
       "total": "7"
     },
     {
@@ -353,7 +371,7 @@
       "total": "4"
     },
     {
-      "rank": "20",
+      "rank": "23",
       "player": "Benjamin Summers",
       "club": "Allscott Heath",
       "total": "7"
@@ -377,34 +395,22 @@
       "total": "7"
     },
     {
-      "rank": "24",
-      "player": "Kieran OConnell",
-      "club": "Sandbach United",
-      "total": "7"
-    },
-    {
       "rank": "-",
-      "player": "Sam Preece",
-      "club": "AFC Bridgnorth",
-      "total": "6"
-    },
-    {
-      "rank": "-",
-      "player": "Sam Lynch",
-      "club": "Stafford Town",
-      "total": "5"
-    },
-    {
-      "rank": "-",
-      "player": "Patryk Mazurkiewicz",
-      "club": "Stafford Town",
+      "player": "Jamie King",
+      "club": "Market Drayton Town",
       "total": "5"
     },
     {
       "rank": "-",
       "player": "Ablay Sowe",
       "club": "Shawbury United",
-      "total": "4"
+      "total": "5"
+    },
+    {
+      "rank": "29",
+      "player": "Kieran OConnell",
+      "club": "Sandbach United",
+      "total": "7"
     },
     {
       "rank": "-",
@@ -413,46 +419,10 @@
       "total": "3"
     },
     {
-      "rank": "30",
-      "player": "Fraser Geddes",
-      "club": "Alsager Town",
-      "total": "6"
-    },
-    {
-      "rank": "-",
-      "player": "Liam Kirton",
-      "club": "Wolverhampton Casuals",
-      "total": "5"
-    },
-    {
-      "rank": "-",
-      "player": "Jamie King",
-      "club": "Market Drayton Town",
-      "total": "3"
-    },
-    {
-      "rank": "-",
-      "player": "Maxwell Chimenes",
-      "club": "Eccleshall",
-      "total": "2"
-    },
-    {
-      "rank": "-",
-      "player": "Harry Woodburn",
-      "club": "Shawbury United",
-      "total": "2"
-    },
-    {
-      "rank": "-",
-      "player": "Leo Wood",
-      "club": "Wolverhampton Casuals",
-      "total": "2"
-    },
-    {
       "rank": "-",
       "player": "Jack Sang",
       "club": "Wolverhampton Casuals",
-      "total": "1"
+      "total": "2"
     }
   ],
   "manOfTheMatch": [
@@ -482,6 +452,12 @@
     },
     {
       "rank": "-",
+      "player": "James Sigsworth",
+      "club": "Barnton",
+      "total": "5"
+    },
+    {
+      "rank": "-",
       "player": "Sam Cudjoe Yankson",
       "club": "Bilston Town",
       "total": "5"
@@ -505,15 +481,9 @@
       "total": "5"
     },
     {
-      "rank": "9",
+      "rank": "10",
       "player": "Harley Renshaw",
       "club": "AFC Knowsley",
-      "total": "4"
-    },
-    {
-      "rank": "-",
-      "player": "James Sigsworth",
-      "club": "Barnton",
       "total": "4"
     },
     {
