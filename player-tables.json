@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:30:53.857Z",
+  "generatedAt": "2026-12-13T14:31:08.699Z",
   "division": "First Division South",
   "appearances": [
     {
@@ -237,7 +237,194 @@
       "total": "17"
     }
   ],
-  "goalscorers": [],
+  "goalscorers": [
+    {
+      "rank": "1",
+      "player": "Nicky Parker",
+      "club": "Eccleshall",
+      "total": "15"
+    },
+    {
+      "rank": "2",
+      "player": "Ross Jones",
+      "club": "Dawley Town",
+      "total": "13"
+    },
+    {
+      "rank": "-",
+      "player": "Nehemia Zazi",
+      "club": "AFC Bridgnorth",
+      "total": "10"
+    },
+    {
+      "rank": "-",
+      "player": "Kyle Foley",
+      "club": "Sandbach United",
+      "total": "10"
+    },
+    {
+      "rank": "5",
+      "player": "Ben Davies",
+      "club": "Allscott Heath",
+      "total": "13"
+    },
+    {
+      "rank": "-",
+      "player": "Callum Parker",
+      "club": "Stafford Town",
+      "total": "12"
+    },
+    {
+      "rank": "-",
+      "player": "Harry Dixon",
+      "club": "Bilston Town",
+      "total": "11"
+    },
+    {
+      "rank": "-",
+      "player": "Kieran Cook",
+      "club": "Wolverhampton Casuals",
+      "total": "11"
+    },
+    {
+      "rank": "-",
+      "player": "Suar Dedja",
+      "club": "AFC Bridgnorth",
+      "total": "10"
+    },
+    {
+      "rank": "-",
+      "player": "Joshua Maris",
+      "club": "Crewe",
+      "total": "6"
+    },
+    {
+      "rank": "11",
+      "player": "Callum Knowles",
+      "club": "Wolverhampton Casuals",
+      "total": "6"
+    },
+    {
+      "rank": "12",
+      "player": "Robbie Hatton",
+      "club": "Sandbach United",
+      "total": "10"
+    },
+    {
+      "rank": "-",
+      "player": "Jordan Deer",
+      "club": "Ashville",
+      "total": "9"
+    },
+    {
+      "rank": "-",
+      "player": "Jordan Crump",
+      "club": "Bilston Town",
+      "total": "9"
+    },
+    {
+      "rank": "15",
+      "player": "Sam Preece",
+      "club": "AFC Bridgnorth",
+      "total": "8"
+    },
+    {
+      "rank": "-",
+      "player": "Darragh Bustin",
+      "club": "Bilston Town",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Lewis McGill",
+      "club": "New Mills",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Matty Birchall",
+      "club": "Sandbach United",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Sam Lynch",
+      "club": "Stafford Town",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Patryk Mazurkiewicz",
+      "club": "Stafford Town",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "George Cross",
+      "club": "Allscott Heath",
+      "total": "6"
+    },
+    {
+      "rank": "-",
+      "player": "Will Frankish",
+      "club": "Glossop North End",
+      "total": "4"
+    },
+    {
+      "rank": "23",
+      "player": "Benjamin Summers",
+      "club": "Allscott Heath",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Thomas Stanton",
+      "club": "Barnton",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Chigozie Ewelike",
+      "club": "Cheadle Heath Nomads",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Eshan Greer",
+      "club": "Stafford Town",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Jamie King",
+      "club": "Market Drayton Town",
+      "total": "5"
+    },
+    {
+      "rank": "-",
+      "player": "Ablay Sowe",
+      "club": "Shawbury United",
+      "total": "5"
+    },
+    {
+      "rank": "29",
+      "player": "Kieran OConnell",
+      "club": "Sandbach United",
+      "total": "7"
+    },
+    {
+      "rank": "-",
+      "player": "Callum Sandle",
+      "club": "Barnton",
+      "total": "3"
+    },
+    {
+      "rank": "-",
+      "player": "Jack Sang",
+      "club": "Wolverhampton Casuals",
+      "total": "2"
+    }
+  ],
   "manOfTheMatch": [
     {
       "rank": "1",
