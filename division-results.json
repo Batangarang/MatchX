@@ -1,100 +1,100 @@
 {
-  "scrapedAt": "2026-12-12T08:31:32.136Z",
+  "scrapedAt": "2026-12-13T05:31:28.557Z",
   "clubs": {
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
-      "form": "WWWLWW",
+      "form": "WWWWLW",
+      "leagueGamesPlayed": 20
+    },
+    "Wolverhampton Casuals": {
+      "clubUrl": "clubpage.php?id=73",
+      "form": "WLWWWW",
+      "leagueGamesPlayed": 18
+    },
+    "Eccleshall": {
+      "clubUrl": "clubpage.php?id=30",
+      "form": "WWDLWW",
       "leagueGamesPlayed": 19
     },
     "Bilston Town": {
       "clubUrl": "clubpage.php?id=355",
-      "form": "WWDWLD",
-      "leagueGamesPlayed": 18
-    },
-    "Wolverhampton Casuals": {
-      "clubUrl": "clubpage.php?id=73",
-      "form": "LWWWWW",
-      "leagueGamesPlayed": 17
-    },
-    "Eccleshall": {
-      "clubUrl": "clubpage.php?id=30",
-      "form": "WDLWWW",
-      "leagueGamesPlayed": 18
+      "form": "DWWDWL",
+      "leagueGamesPlayed": 19
     },
     "Stafford Town": {
       "clubUrl": "clubpage.php?id=182",
-      "form": "WLWLWD",
-      "leagueGamesPlayed": 19
+      "form": "WWLWLW",
+      "leagueGamesPlayed": 20
     },
     "Barnton": {
       "clubUrl": "clubpage.php?id=266",
-      "form": "WWWWDW",
+      "form": "LWWWWD",
+      "leagueGamesPlayed": 21
+    },
+    "Dawley Town *": {
+      "clubUrl": "clubpage.php?id=635",
+      "form": "WLWLWW",
       "leagueGamesPlayed": 20
     },
     "Allscott Heath": {
       "clubUrl": "clubpage.php?id=816",
-      "form": "LWWLWW",
-      "leagueGamesPlayed": 19
+      "form": "LLWWLW",
+      "leagueGamesPlayed": 20
     },
     "New Mills": {
       "clubUrl": "clubpage.php?id=91",
-      "form": "DWLLLW",
-      "leagueGamesPlayed": 22
-    },
-    "Dawley Town *": {
-      "clubUrl": "clubpage.php?id=635",
-      "form": "LWLWWD",
-      "leagueGamesPlayed": 19
+      "form": "LDWLLL",
+      "leagueGamesPlayed": 23
     },
     "Brereton Social": {
       "clubUrl": "clubpage.php?id=459",
-      "form": "LLWWLD",
-      "leagueGamesPlayed": 20
-    },
-    "Crewe": {
-      "clubUrl": "clubpage.php?id=591",
-      "form": "WWLLWL",
-      "leagueGamesPlayed": 19
-    },
-    "Market Drayton Town": {
-      "clubUrl": "clubpage.php?id=224",
-      "form": "WDLWLL",
+      "form": "WLLWWL",
       "leagueGamesPlayed": 21
     },
     "Shawbury United": {
       "clubUrl": "clubpage.php?id=792",
-      "form": "DLWWLD",
-      "leagueGamesPlayed": 19
+      "form": "WDLWWL",
+      "leagueGamesPlayed": 20
+    },
+    "Market Drayton Town": {
+      "clubUrl": "clubpage.php?id=224",
+      "form": "WWDLWL",
+      "leagueGamesPlayed": 22
+    },
+    "Crewe": {
+      "clubUrl": "clubpage.php?id=591",
+      "form": "DWWLLW",
+      "leagueGamesPlayed": 20
     },
     "Cheadle Heath Nomads": {
       "clubUrl": "clubpage.php?id=713",
-      "form": "LLDDWW",
-      "leagueGamesPlayed": 21
+      "form": "LLLDDW",
+      "leagueGamesPlayed": 22
     },
     "Foley Meir": {
       "clubUrl": "clubpage.php?id=898",
-      "form": "WLLLLW",
-      "leagueGamesPlayed": 19
+      "form": "LWLLLL",
+      "leagueGamesPlayed": 20
     },
     "Wednesfield Community": {
       "clubUrl": "clubpage.php?id=191",
-      "form": "LLLDLL",
-      "leagueGamesPlayed": 20
+      "form": "LLLLDL",
+      "leagueGamesPlayed": 21
     },
     "Alsager Town": {
       "clubUrl": "clubpage.php?id=3",
-      "form": "DLLWDW",
-      "leagueGamesPlayed": 21
+      "form": "LDLLWD",
+      "leagueGamesPlayed": 22
     },
     "Telford Town": {
       "clubUrl": "clubpage.php?id=881",
-      "form": "LLWLLL",
-      "leagueGamesPlayed": 19
+      "form": "LLLWLL",
+      "leagueGamesPlayed": 20
     },
     "Widnes Town": {
       "clubUrl": "clubpage.php?id=868",
-      "form": "LLLDDL",
-      "leagueGamesPlayed": 22
+      "form": "LLLLDD",
+      "leagueGamesPlayed": 23
     }
   }
 }

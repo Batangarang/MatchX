@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-13T04:30:54.801Z",
+  "scrapedAt": "2026-12-13T05:31:29.581Z",
   "division": "First Division South",
   "standings": [
     {
@@ -29,7 +29,7 @@
       "goalDifference": "29",
       "points": "42",
       "clubUrl": "clubpage.php?id=936",
-      "form": "WWWLWW",
+      "form": "WWWWLW",
       "formIncludesCup": false
     },
     {
@@ -44,7 +44,7 @@
       "goalDifference": "22",
       "points": "40",
       "clubUrl": "clubpage.php?id=73",
-      "form": "LWWWWW",
+      "form": "WLWWWW",
       "formIncludesCup": false
     },
     {
@@ -59,7 +59,7 @@
       "goalDifference": "27",
       "points": "38",
       "clubUrl": "clubpage.php?id=30",
-      "form": "WDLWWW",
+      "form": "WWDLWW",
       "formIncludesCup": false
     },
     {
@@ -74,7 +74,7 @@
       "goalDifference": "25",
       "points": "38",
       "clubUrl": "clubpage.php?id=355",
-      "form": "WWDWLD",
+      "form": "DWWDWL",
       "formIncludesCup": false
     },
     {
@@ -89,7 +89,7 @@
       "goalDifference": "20",
       "points": "38",
       "clubUrl": "clubpage.php?id=182",
-      "form": "WLWLWD",
+      "form": "WWLWLW",
       "formIncludesCup": false
     },
     {
@@ -104,7 +104,7 @@
       "goalDifference": "12",
       "points": "34",
       "clubUrl": "clubpage.php?id=266",
-      "form": "WWWWDW",
+      "form": "LWWWWD",
       "formIncludesCup": false
     },
     {
@@ -119,7 +119,7 @@
       "goalDifference": "3",
       "points": "27",
       "clubUrl": "clubpage.php?id=635",
-      "form": "LWLWWD",
+      "form": "WLWLWW",
       "formIncludesCup": false
     },
     {
@@ -134,7 +134,7 @@
       "goalDifference": "16",
       "points": "26",
       "clubUrl": "clubpage.php?id=816",
-      "form": "LWWLWW",
+      "form": "LLWWLW",
       "formIncludesCup": false
     },
     {
@@ -149,7 +149,7 @@
       "goalDifference": "-1",
       "points": "25",
       "clubUrl": "clubpage.php?id=91",
-      "form": "DWLLLW",
+      "form": "LDWLLL",
       "formIncludesCup": false
     },
     {
@@ -164,7 +164,7 @@
       "goalDifference": "-3",
       "points": "24",
       "clubUrl": "clubpage.php?id=459",
-      "form": "LLWWLD",
+      "form": "WLLWWL",
       "formIncludesCup": false
     },
     {
@@ -179,7 +179,7 @@
       "goalDifference": "-9",
       "points": "24",
       "clubUrl": "clubpage.php?id=792",
-      "form": "DLWWLD",
+      "form": "WDLWWL",
       "formIncludesCup": false
     },
     {
@@ -194,7 +194,7 @@
       "goalDifference": "-10",
       "points": "24",
       "clubUrl": "clubpage.php?id=224",
-      "form": "WDLWLL",
+      "form": "WWDLWL",
       "formIncludesCup": false
     },
     {
@@ -209,7 +209,7 @@
       "goalDifference": "-10",
       "points": "22",
       "clubUrl": "clubpage.php?id=591",
-      "form": "WWLLWL",
+      "form": "DWWLLW",
       "formIncludesCup": false
     },
     {
@@ -224,7 +224,7 @@
       "goalDifference": "-9",
       "points": "19",
       "clubUrl": "clubpage.php?id=713",
-      "form": "LLDDWW",
+      "form": "LLLDDW",
       "formIncludesCup": false
     },
     {
@@ -239,7 +239,7 @@
       "goalDifference": "-16",
       "points": "18",
       "clubUrl": "clubpage.php?id=898",
-      "form": "WLLLLW",
+      "form": "LWLLLL",
       "formIncludesCup": false
     },
     {
@@ -254,7 +254,7 @@
       "goalDifference": "-28",
       "points": "16",
       "clubUrl": "clubpage.php?id=191",
-      "form": "LLLDLL",
+      "form": "LLLLDL",
       "formIncludesCup": false
     },
     {
@@ -269,7 +269,7 @@
       "goalDifference": "-17",
       "points": "12",
       "clubUrl": "clubpage.php?id=3",
-      "form": "DLLWDW",
+      "form": "LDLLWD",
       "formIncludesCup": false
     },
     {
@@ -284,7 +284,7 @@
       "goalDifference": "-38",
       "points": "10",
       "clubUrl": "clubpage.php?id=881",
-      "form": "LLWLLL",
+      "form": "LLLWLL",
       "formIncludesCup": false
     },
     {
@@ -299,7 +299,7 @@
       "goalDifference": "-42",
       "points": "8",
       "clubUrl": "clubpage.php?id=868",
-      "form": "LLLDDL",
+      "form": "LLLLDD",
       "formIncludesCup": false
     }
   ]
