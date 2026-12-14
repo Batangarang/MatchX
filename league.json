@@ -1,9 +1,24 @@
 {
-  "scrapedAt": "2026-12-14T21:31:04.284Z",
+  "scrapedAt": "2026-12-14T22:31:04.044Z",
   "division": "First Division South",
   "standings": [
     {
       "position": 1,
+      "team": "AFC Bridgnorth",
+      "played": "19",
+      "won": "14",
+      "drawn": "3",
+      "lost": "2",
+      "for": "53",
+      "against": "21",
+      "goalDifference": "32",
+      "points": "45",
+      "clubUrl": "clubpage.php?id=936",
+      "form": "WWWWLW",
+      "formIncludesCup": false
+    },
+    {
+      "position": 2,
       "team": "Sandbach United",
       "played": "19",
       "won": "14",
@@ -15,21 +30,6 @@
       "points": "43",
       "clubUrl": "clubpage.php?id=803",
       "form": "WWWWLL",
-      "formIncludesCup": false
-    },
-    {
-      "position": 2,
-      "team": "AFC Bridgnorth",
-      "played": "18",
-      "won": "13",
-      "drawn": "3",
-      "lost": "2",
-      "for": "50",
-      "against": "21",
-      "goalDifference": "29",
-      "points": "42",
-      "clubUrl": "clubpage.php?id=936",
-      "form": "WWWWLW",
       "formIncludesCup": false
     },
     {
@@ -215,13 +215,13 @@
     {
       "position": 15,
       "team": "Cheadle Heath Nomads",
-      "played": "20",
+      "played": "21",
       "won": "4",
       "drawn": "7",
-      "lost": "9",
+      "lost": "10",
       "for": "26",
-      "against": "35",
-      "goalDifference": "-9",
+      "against": "38",
+      "goalDifference": "-12",
       "points": "19",
       "clubUrl": "clubpage.php?id=713",
       "form": "LLLDDW",
