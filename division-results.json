@@ -1,10 +1,10 @@
 {
-  "scrapedAt": "2026-12-14T02:31:29.918Z",
+  "scrapedAt": "2026-12-14T23:31:33.584Z",
   "clubs": {
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
-      "form": "WWWWLW",
-      "leagueGamesPlayed": 20
+      "form": "WWWWWL",
+      "leagueGamesPlayed": 21
     },
     "Wolverhampton Casuals": {
       "clubUrl": "clubpage.php?id=73",
@@ -68,8 +68,8 @@
     },
     "Cheadle Heath Nomads": {
       "clubUrl": "clubpage.php?id=713",
-      "form": "LLLDDW",
-      "leagueGamesPlayed": 22
+      "form": "LLLLDD",
+      "leagueGamesPlayed": 23
     },
     "Foley Meir": {
       "clubUrl": "clubpage.php?id=898",
