@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T23:31:33.584Z",
+  "scrapedAt": "2026-12-15T20:31:37.451Z",
   "clubs": {
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
@@ -9,7 +9,7 @@
     "Wolverhampton Casuals": {
       "clubUrl": "clubpage.php?id=73",
       "form": "WLWWWW",
-      "leagueGamesPlayed": 18
+      "leagueGamesPlayed": 19
     },
     "Eccleshall": {
       "clubUrl": "clubpage.php?id=30",
@@ -44,7 +44,7 @@
     "New Mills": {
       "clubUrl": "clubpage.php?id=91",
       "form": "LDWLLL",
-      "leagueGamesPlayed": 23
+      "leagueGamesPlayed": 24
     },
     "Brereton Social": {
       "clubUrl": "clubpage.php?id=459",
@@ -64,7 +64,7 @@
     "Crewe": {
       "clubUrl": "clubpage.php?id=591",
       "form": "DWWLLW",
-      "leagueGamesPlayed": 20
+      "leagueGamesPlayed": 21
     },
     "Cheadle Heath Nomads": {
       "clubUrl": "clubpage.php?id=713",
@@ -94,7 +94,7 @@
     "Widnes Town": {
       "clubUrl": "clubpage.php?id=868",
       "form": "LLLLDD",
-      "leagueGamesPlayed": 23
+      "leagueGamesPlayed": 24
     }
   }
 }
