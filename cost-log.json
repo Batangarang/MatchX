@@ -5329,6 +5329,16 @@
       "outputTokens": 0,
       "xCostGBP": 0.015,
       "aiCostGBP": 0
+    },
+    {
+      "script": "recap-recap",
+      "timestamp": "2026-12-15T22:30:48.584Z",
+      "getxapiCalls": 0,
+      "claudeCalls": 1,
+      "inputTokens": 2783,
+      "outputTokens": 353,
+      "xCostGBP": 0,
+      "aiCostGBP": 0.0034
     }
   ]
 }
