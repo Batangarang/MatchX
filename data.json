@@ -1,26 +1,16 @@
 {
-  "scrapedAt": "2026-12-15T21:31:03.060Z",
+  "scrapedAt": "2026-12-15T22:31:09.519Z",
   "nextFixture": {
-    "date": "Tue 15/12/26",
-    "opposition": "Brereton Social",
-    "opponentUrl": "clubpage.php?id=459",
-    "homeAway": "H",
-    "kickoff": "19:45",
+    "date": "Sat 19/12/26",
+    "opposition": "Alsager Town",
+    "opponentUrl": "clubpage.php?id=3",
+    "homeAway": "A",
+    "kickoff": "15:00",
     "score": null,
     "scorers": null,
     "competitionNote": null
   },
   "nextFixtures": [
-    {
-      "date": "Tue 15/12/26",
-      "opposition": "Brereton Social",
-      "opponentUrl": "clubpage.php?id=459",
-      "homeAway": "H",
-      "kickoff": "19:45",
-      "score": null,
-      "scorers": null,
-      "competitionNote": null
-    },
     {
       "date": "Sat 19/12/26",
       "opposition": "Alsager Town",
@@ -60,19 +50,39 @@
       "score": null,
       "scorers": null,
       "competitionNote": null
+    },
+    {
+      "date": "Sat 16/01/27",
+      "opposition": "AFC Bridgnorth",
+      "opponentUrl": "clubpage.php?id=936",
+      "homeAway": "H",
+      "kickoff": "15:00",
+      "score": null,
+      "scorers": null,
+      "competitionNote": null
     }
   ],
   "lastResult": {
-    "date": "Sat 12/12/26",
-    "opposition": "Barnton",
-    "opponentUrl": "clubpage.php?id=266",
+    "date": "Tue 15/12/26",
+    "opposition": "Brereton Social",
+    "opponentUrl": "clubpage.php?id=459",
     "homeAway": "H",
-    "kickoff": "15:00",
-    "score": "W 2-0",
-    "scorers": "Alfie Carmichael (53) Robbie Hatton (71)",
+    "kickoff": "19:45",
+    "score": "W 3-0",
+    "scorers": "Matty Birchall (4) Jack Finney (12) Matty Birchall (20)",
     "competitionNote": null
   },
   "lastResults": [
+    {
+      "date": "Tue 15/12/26",
+      "opposition": "Brereton Social",
+      "opponentUrl": "clubpage.php?id=459",
+      "homeAway": "H",
+      "kickoff": "19:45",
+      "score": "W 3-0",
+      "scorers": "Matty Birchall (4) Jack Finney (12) Matty Birchall (20)",
+      "competitionNote": null
+    },
     {
       "date": "Sat 12/12/26",
       "opposition": "Barnton",
@@ -91,16 +101,6 @@
       "kickoff": "15:00",
       "score": "W 2-0",
       "scorers": "Alfie Carmichael (12) Matthew Birchall (25)",
-      "competitionNote": null
-    },
-    {
-      "date": "Sat 21/11/26",
-      "opposition": "Shawbury United",
-      "opponentUrl": "clubpage.php?id=792",
-      "homeAway": "H",
-      "kickoff": "15:00",
-      "score": "W 3-0",
-      "scorers": "Robbie Hatton (4) Robbie Hatton (57) Matthew Birchall (76)",
       "competitionNote": null
     }
   ],
@@ -351,8 +351,8 @@
       "opponentUrl": "clubpage.php?id=459",
       "homeAway": "H",
       "kickoff": "19:45",
-      "score": null,
-      "scorers": null,
+      "score": "W 3-0",
+      "scorers": "Matty Birchall (4) Jack Finney (12) Matty Birchall (20)",
       "competitionNote": null
     },
     {

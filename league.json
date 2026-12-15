@@ -1,9 +1,24 @@
 {
-  "scrapedAt": "2026-12-15T21:31:04.657Z",
+  "scrapedAt": "2026-12-15T22:31:10.750Z",
   "division": "First Division South",
   "standings": [
     {
       "position": 1,
+      "team": "Sandbach United",
+      "played": "20",
+      "won": "15",
+      "drawn": "1",
+      "lost": "4",
+      "for": "54",
+      "against": "22",
+      "goalDifference": "32",
+      "points": "46",
+      "clubUrl": "clubpage.php?id=803",
+      "form": "WWWWWL",
+      "formIncludesCup": false
+    },
+    {
+      "position": 2,
       "team": "AFC Bridgnorth",
       "played": "19",
       "won": "14",
@@ -15,21 +30,6 @@
       "points": "45",
       "clubUrl": "clubpage.php?id=936",
       "form": "WWWWWL",
-      "formIncludesCup": false
-    },
-    {
-      "position": 2,
-      "team": "Sandbach United",
-      "played": "19",
-      "won": "14",
-      "drawn": "1",
-      "lost": "4",
-      "for": "51",
-      "against": "22",
-      "goalDifference": "29",
-      "points": "43",
-      "clubUrl": "clubpage.php?id=803",
-      "form": "WWWWLL",
       "formIncludesCup": false
     },
     {
@@ -155,13 +155,13 @@
     {
       "position": 11,
       "team": "Brereton Social",
-      "played": "20",
+      "played": "21",
       "won": "6",
       "drawn": "6",
-      "lost": "8",
+      "lost": "9",
       "for": "26",
-      "against": "29",
-      "goalDifference": "-3",
+      "against": "32",
+      "goalDifference": "-6",
       "points": "24",
       "clubUrl": "clubpage.php?id=459",
       "form": "WLLWWL",
