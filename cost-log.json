@@ -2,46 +2,6 @@
   "entries": [
     {
       "script": "x-posts",
-      "timestamp": "2026-11-14T19:35:18.072Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-insights",
-      "timestamp": "2026-11-14T19:35:21.178Z",
-      "getxapiCalls": 0,
-      "claudeCalls": 1,
-      "inputTokens": 1171,
-      "outputTokens": 102,
-      "xCostGBP": 0,
-      "aiCostGBP": 0.0013
-    },
-    {
-      "script": "division-posts",
-      "timestamp": "2026-11-14T20:01:19.416Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
-      "timestamp": "2026-11-14T20:35:19.716Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-posts",
       "timestamp": "2026-11-14T21:35:24.932Z",
       "getxapiCalls": 1,
       "claudeCalls": 0,
@@ -4073,6 +4033,16 @@
     {
       "script": "division-posts",
       "timestamp": "2026-12-19T19:31:01.007Z",
+      "getxapiCalls": 20,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.015,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "division-posts",
+      "timestamp": "2026-12-19T21:31:15.016Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
