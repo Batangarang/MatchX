@@ -1,66 +1,6 @@
 {
   "entries": [
     {
-      "script": "x-posts",
-      "timestamp": "2026-11-14T17:05:28.731Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "x-insights",
-      "timestamp": "2026-11-14T17:05:31.940Z",
-      "getxapiCalls": 0,
-      "claudeCalls": 1,
-      "inputTokens": 1104,
-      "outputTokens": 95,
-      "xCostGBP": 0,
-      "aiCostGBP": 0.0012
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-11-14T17:10:35.436Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-11-14T17:15:34.601Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-11-14T17:20:58.796Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 5482,
-      "outputTokens": 1407,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0094
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-11-14T17:25:29.997Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0
-    },
-    {
       "script": "division-posts",
       "timestamp": "2026-11-14T17:31:17.926Z",
       "getxapiCalls": 24,
@@ -4159,6 +4099,16 @@
       "outputTokens": 0,
       "xCostGBP": 0.015,
       "aiCostGBP": 0
+    },
+    {
+      "script": "recap-recap",
+      "timestamp": "2026-12-19T17:30:51.894Z",
+      "getxapiCalls": 0,
+      "claudeCalls": 1,
+      "inputTokens": 3004,
+      "outputTokens": 398,
+      "xCostGBP": 0,
+      "aiCostGBP": 0.0037
     }
   ]
 }
