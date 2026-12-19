@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:31:10.794Z",
+  "generatedAt": "2026-12-19T19:31:02.654Z",
   "history": [
     {
       "gamesPlayed": 1,
@@ -240,6 +240,18 @@
       "cumGoalsFor": 54,
       "cumGoalsAgainst": 22,
       "cumGoalDifference": 32
+    },
+    {
+      "gamesPlayed": 21,
+      "date": "Sat 19/12/26",
+      "opponent": "Alsager Town",
+      "position": 1,
+      "points": 49,
+      "gameGoalsFor": 0,
+      "gameGoalsAgainst": 3,
+      "cumGoalsFor": 57,
+      "cumGoalsAgainst": 22,
+      "cumGoalDifference": 35
     }
   ]
 }
