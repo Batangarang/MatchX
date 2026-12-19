@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T12:01:22.713Z",
-  "sinceDate": "2026-12-12T12:00:59.881Z",
+  "generatedAt": "2026-12-19T14:30:56.173Z",
+  "sinceDate": "2026-12-12T14:30:45.375Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -416,7 +416,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @EccleshallFC: Authentication service unavailable"
+      "error": "GetXAPI error for @EccleshallFC: Insufficient credits"
     },
     {
       "name": "New Mills",
