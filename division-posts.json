@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T09:31:15.538Z",
-  "sinceDate": "2026-12-12T09:31:03.621Z",
+  "generatedAt": "2026-12-19T12:01:20.573Z",
+  "sinceDate": "2026-12-12T12:00:52.760Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -160,7 +160,7 @@
           "images": []
         }
       ],
-      "error": "GetXAPI error for @SandbachFC_1st: Insufficient credits"
+      "error": "GetXAPI error for @SandbachFC_1st: Authentication service unavailable"
     },
     {
       "name": "Eccleshall",
@@ -416,7 +416,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @EccleshallFC: Insufficient credits"
+      "error": "GetXAPI error for @EccleshallFC: Authentication service unavailable"
     },
     {
       "name": "New Mills",
@@ -904,7 +904,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @TelfordTownFC: Insufficient credits"
+      "error": "GetXAPI error for @TelfordTownFC: Authentication service unavailable"
     },
     {
       "name": "Crewe",
@@ -937,7 +937,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @crewefc: Insufficient credits"
+      "error": "GetXAPI error for @crewefc: Authentication service unavailable"
     },
     {
       "name": "Widnes Town",
