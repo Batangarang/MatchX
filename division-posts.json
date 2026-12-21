@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T00:31:15.707Z",
-  "sinceDate": "2026-12-14T00:30:43.890Z",
+  "generatedAt": "2026-12-21T00:31:19.982Z",
+  "sinceDate": "2026-12-14T00:30:48.889Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -937,7 +937,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @crewefc: Insufficient credits"
+      "error": "GetXAPI error for @crewefc: Authentication service unavailable"
     },
     {
       "name": "Widnes Town",
@@ -1587,7 +1587,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @barntonfc: Authentication service unavailable"
+      "error": "GetXAPI error for @barntonfc: Insufficient credits"
     },
     {
       "name": "Bilston Town",
