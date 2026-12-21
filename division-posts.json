@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T14:01:38.377Z",
-  "sinceDate": "2026-12-14T14:01:04.938Z",
+  "generatedAt": "2026-12-21T14:01:46.777Z",
+  "sinceDate": "2026-12-14T14:01:23.063Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -528,7 +528,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @NewMillsFC: Authentication service unavailable"
+      "error": "GetXAPI error for @NewMillsFC: Insufficient credits"
     },
     {
       "name": "Stafford Town",
@@ -813,7 +813,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @StaffordTown1st: Authentication service unavailable"
+      "error": "GetXAPI error for @StaffordTown1st: Insufficient credits"
     },
     {
       "name": "Telford Town",
