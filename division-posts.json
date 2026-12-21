@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T05:01:30.915Z",
-  "sinceDate": "2026-12-14T05:00:56.930Z",
+  "generatedAt": "2026-12-21T05:01:50.384Z",
+  "sinceDate": "2026-12-14T05:01:09.262Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -1689,7 +1689,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @bilstontownfc: Insufficient credits"
+      "error": "GetXAPI error for @bilstontownfc: Authentication service unavailable"
     },
     {
       "name": "AFC Bridgnorth",
@@ -1703,7 +1703,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @AFCBridgnorth: Insufficient credits"
+      "error": "GetXAPI error for @AFCBridgnorth: Authentication service unavailable"
     },
     {
       "name": "Brereton Social",
@@ -1749,7 +1749,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @breretonsocialf: Insufficient credits"
+      "error": "GetXAPI error for @breretonsocialf: Authentication service unavailable"
     },
     {
       "name": "Cheadle Heath Nomads",
@@ -1770,7 +1770,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @CheadleNomads: Insufficient credits"
+      "error": "GetXAPI error for @CheadleNomads: Authentication service unavailable"
     },
     {
       "name": "Dawley Town",
@@ -2200,7 +2200,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @MDTFC: Insufficient credits"
+      "error": "GetXAPI error for @MDTFC: Authentication service unavailable"
     },
     {
       "name": "Shawbury United",
@@ -2320,7 +2320,7 @@
           "images": []
         }
       ],
-      "error": "GetXAPI error for @shawburyutd: Insufficient credits"
+      "error": "GetXAPI error for @shawburyutd: Authentication service unavailable"
     },
     {
       "name": "Wolverhampton Casuals",
@@ -2640,7 +2640,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @foley_fc: Authentication service unavailable"
+      "error": "GetXAPI error for @foley_fc: Insufficient credits"
     }
   ]
 }
