@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T00:31:19.982Z",
-  "sinceDate": "2026-12-14T00:30:48.889Z",
+  "generatedAt": "2026-12-21T05:01:30.915Z",
+  "sinceDate": "2026-12-14T05:00:56.930Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -937,7 +937,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @crewefc: Authentication service unavailable"
+      "error": "GetXAPI error for @crewefc: Insufficient credits"
     },
     {
       "name": "Widnes Town",
@@ -2547,7 +2547,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @WolvesCassies: Insufficient credits"
+      "error": "GetXAPI error for @WolvesCassies: Authentication service unavailable"
     },
     {
       "name": "Foley Meir",
@@ -2640,7 +2640,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @foley_fc: Insufficient credits"
+      "error": "GetXAPI error for @foley_fc: Authentication service unavailable"
     }
   ]
 }
