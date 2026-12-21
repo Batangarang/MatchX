@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T05:01:50.384Z",
-  "sinceDate": "2026-12-14T05:01:09.262Z",
+  "generatedAt": "2026-12-21T09:30:58.958Z",
+  "sinceDate": "2026-12-14T09:30:48.007Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -1689,7 +1689,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @bilstontownfc: Authentication service unavailable"
+      "error": "GetXAPI error for @bilstontownfc: Insufficient credits"
     },
     {
       "name": "AFC Bridgnorth",
@@ -1703,7 +1703,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @AFCBridgnorth: Authentication service unavailable"
+      "error": "GetXAPI error for @AFCBridgnorth: Insufficient credits"
     },
     {
       "name": "Brereton Social",
@@ -1749,7 +1749,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @breretonsocialf: Authentication service unavailable"
+      "error": "GetXAPI error for @breretonsocialf: Insufficient credits"
     },
     {
       "name": "Cheadle Heath Nomads",
@@ -1770,7 +1770,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @CheadleNomads: Authentication service unavailable"
+      "error": "GetXAPI error for @CheadleNomads: Insufficient credits"
     },
     {
       "name": "Dawley Town",
@@ -2200,7 +2200,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @MDTFC: Authentication service unavailable"
+      "error": "GetXAPI error for @MDTFC: Insufficient credits"
     },
     {
       "name": "Shawbury United",
@@ -2320,7 +2320,7 @@
           "images": []
         }
       ],
-      "error": "GetXAPI error for @shawburyutd: Authentication service unavailable"
+      "error": "GetXAPI error for @shawburyutd: Insufficient credits"
     },
     {
       "name": "Wolverhampton Casuals",
@@ -2547,7 +2547,7 @@
           ]
         }
       ],
-      "error": "GetXAPI error for @WolvesCassies: Authentication service unavailable"
+      "error": "GetXAPI error for @WolvesCassies: Insufficient credits"
     },
     {
       "name": "Foley Meir",
