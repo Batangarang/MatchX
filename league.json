@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-23T14:01:08.286Z",
+  "scrapedAt": "2026-12-23T15:01:44.693Z",
   "division": "First Division South",
   "standings": [
     {
@@ -119,7 +119,7 @@
       "goalDifference": "16",
       "points": "29",
       "clubUrl": "clubpage.php?id=816",
-      "form": "LLLWWL",
+      "form": "WLLLWW",
       "formIncludesCup": false
     },
     {
@@ -134,7 +134,7 @@
       "goalDifference": "-7",
       "points": "28",
       "clubUrl": "clubpage.php?id=792",
-      "form": "DWDLWW",
+      "form": "WDWDLW",
       "formIncludesCup": false
     },
     {
@@ -209,7 +209,7 @@
       "goalDifference": "-11",
       "points": "22",
       "clubUrl": "clubpage.php?id=591",
-      "form": "DWWLLW",
+      "form": "LDWWLL",
       "formIncludesCup": false
     },
     {
@@ -254,7 +254,7 @@
       "goalDifference": "-30",
       "points": "16",
       "clubUrl": "clubpage.php?id=191",
-      "form": "LLLLDL",
+      "form": "LLLLLD",
       "formIncludesCup": false
     },
     {

@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-22T18:01:20.879Z",
+  "scrapedAt": "2026-12-23T15:01:43.920Z",
   "clubs": {
     "AFC Bridgnorth": {
       "clubUrl": "clubpage.php?id=936",
@@ -31,25 +31,25 @@
       "form": "WLWWWW",
       "leagueGamesPlayed": 22
     },
+    "Allscott Heath": {
+      "clubUrl": "clubpage.php?id=816",
+      "form": "WLLLWW",
+      "leagueGamesPlayed": 22
+    },
+    "Shawbury United": {
+      "clubUrl": "clubpage.php?id=792",
+      "form": "WDWDLW",
+      "leagueGamesPlayed": 22
+    },
     "Dawley Town *": {
       "clubUrl": "clubpage.php?id=635",
       "form": "WLWLWW",
       "leagueGamesPlayed": 20
     },
-    "Allscott Heath": {
-      "clubUrl": "clubpage.php?id=816",
-      "form": "LLLWWL",
-      "leagueGamesPlayed": 21
-    },
     "New Mills": {
       "clubUrl": "clubpage.php?id=91",
       "form": "LDWLLL",
       "leagueGamesPlayed": 24
-    },
-    "Shawbury United": {
-      "clubUrl": "clubpage.php?id=792",
-      "form": "DWDLWW",
-      "leagueGamesPlayed": 21
     },
     "Brereton Social": {
       "clubUrl": "clubpage.php?id=459",
@@ -63,8 +63,8 @@
     },
     "Crewe": {
       "clubUrl": "clubpage.php?id=591",
-      "form": "DWWLLW",
-      "leagueGamesPlayed": 22
+      "form": "LDWWLL",
+      "leagueGamesPlayed": 23
     },
     "Cheadle Heath Nomads": {
       "clubUrl": "clubpage.php?id=713",
@@ -78,8 +78,8 @@
     },
     "Wednesfield Community": {
       "clubUrl": "clubpage.php?id=191",
-      "form": "LLLLDL",
-      "leagueGamesPlayed": 22
+      "form": "LLLLLD",
+      "leagueGamesPlayed": 23
     },
     "Alsager Town": {
       "clubUrl": "clubpage.php?id=3",
@@ -89,12 +89,12 @@
     "Telford Town": {
       "clubUrl": "clubpage.php?id=881",
       "form": "LLLLWL",
-      "leagueGamesPlayed": 21
+      "leagueGamesPlayed": 22
     },
     "Widnes Town": {
       "clubUrl": "clubpage.php?id=868",
       "form": "DLLLLD",
-      "leagueGamesPlayed": 25
+      "leagueGamesPlayed": 26
     }
   }
 }
