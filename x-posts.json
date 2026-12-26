@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T14:20:41.494Z",
+  "scrapedAt": "2026-12-26T14:30:35.733Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,14 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Our Boxing Day line up. https://t.co/OMenldU5Lp",
+      "createdAt": "2026-12-26T14:22:56.000Z",
+      "images": [
+        "https://pbs.twimg.com/media/HaeLq_yWQAEMU3-.jpg"
+      ],
+      "isMatchday": true
     },
     {
       "text": "It is that time of the year again where you blow off the cobwebs, and bring the family out for some fresh air with a traditional visit to watch a game of football. We host @CreweFC for the first time since they joined the @nwcfl in the boxing day derby game. \n\nMerry Christmas. https://t.co/VfSrTqDEBk",
@@ -61,12 +69,6 @@
     {
       "text": "⚫️⚪️ v🟡🟡\n\nAlsager Town v Sandbach United\n\nMason Wilson replaces Matty Birchall\n\n@alsagertown_fc \n\n0 2\n\n88 mins",
       "createdAt": "2026-12-19T16:45:02.000Z",
-      "images": [],
-      "isMatchday": true
-    },
-    {
-      "text": "⚫️⚪️ v🟡🟡\n\nAlsager Town v Sandbach United\n\nOli Ford replaces Alfie Carmichael \n\n@alsagertown_fc \n\n0 2\n\n84 mins",
-      "createdAt": "2026-12-19T16:39:41.000Z",
       "images": [],
       "isMatchday": true
     }
