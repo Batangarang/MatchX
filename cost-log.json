@@ -2831,13 +2831,13 @@
       "aiCostGBP": 0
     },
     {
-      "script": "matchday-live",
-      "timestamp": "2026-12-26T14:01:08.078Z",
-      "getxapiCalls": 3,
+      "script": "division-posts",
+      "timestamp": "2026-12-26T14:01:41.945Z",
+      "getxapiCalls": 28,
       "claudeCalls": 0,
       "inputTokens": 0,
       "outputTokens": 0,
-      "xCostGBP": 0.0023,
+      "xCostGBP": 0.021,
       "aiCostGBP": 0
     }
   ]
