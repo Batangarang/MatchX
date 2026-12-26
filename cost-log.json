@@ -3169,6 +3169,16 @@
       "outputTokens": 1120,
       "xCostGBP": 0.0015,
       "aiCostGBP": 0.0064
+    },
+    {
+      "script": "x-posts",
+      "timestamp": "2026-12-26T16:15:34.749Z",
+      "getxapiCalls": 1,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.0008,
+      "aiCostGBP": 0
     }
   ]
 }
