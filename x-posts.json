@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T15:30:34.068Z",
+  "scrapedAt": "2026-12-26T15:35:21.114Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,12 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCrewe thought they scored an equaliser but the liner had other ideas and raise his flag for offside\n\n@CreweFC \n\n1 0",
+      "createdAt": "2026-12-26T15:34:09.000Z",
+      "images": [],
+      "isMatchday": true
     },
     {
       "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nElliott Booth gets a yellow for a dreadful challenge on Hatton\n\n@CreweFC \n\n1 0\n\n30 mins",
@@ -61,14 +67,6 @@
         "https://pbs.twimg.com/media/HaeLq_yWQAEMU3-.jpg"
       ],
       "isMatchday": true
-    },
-    {
-      "text": "It is that time of the year again where you blow off the cobwebs, and bring the family out for some fresh air with a traditional visit to watch a game of football. We host @CreweFC for the first time since they joined the @nwcfl in the boxing day derby game. \n\nMerry Christmas. https://t.co/VfSrTqDEBk",
-      "createdAt": "2026-12-25T20:21:02.000Z",
-      "images": [
-        "https://pbs.twimg.com/media/HaaTRWhWUAAiGtX.png"
-      ],
-      "isMatchday": false
     }
   ]
 }
