@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:31:02.654Z",
+  "generatedAt": "2026-12-26T18:01:02.526Z",
   "history": [
     {
       "gamesPlayed": 1,
@@ -252,6 +252,18 @@
       "cumGoalsFor": 57,
       "cumGoalsAgainst": 22,
       "cumGoalDifference": 35
+    },
+    {
+      "gamesPlayed": 22,
+      "date": "Sat 26/12/26",
+      "opponent": "Crewe",
+      "position": 1,
+      "points": 52,
+      "gameGoalsFor": 2,
+      "gameGoalsAgainst": 1,
+      "cumGoalsFor": 59,
+      "cumGoalsAgainst": 23,
+      "cumGoalDifference": 36
     }
   ]
 }
