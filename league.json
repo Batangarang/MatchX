@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T21:01:09.977Z",
+  "scrapedAt": "2026-12-26T22:01:27.116Z",
   "division": "First Division South",
   "standings": [
     {
@@ -140,14 +140,14 @@
     {
       "position": 10,
       "team": "Shawbury United",
-      "played": "21",
+      "played": "22",
       "won": "8",
-      "drawn": "4",
+      "drawn": "5",
       "lost": "9",
-      "for": "30",
-      "against": "37",
+      "for": "31",
+      "against": "38",
       "goalDifference": "-7",
-      "points": "28",
+      "points": "29",
       "clubUrl": "clubpage.php?id=792",
       "form": "WDWDLW",
       "formIncludesCup": false
@@ -169,6 +169,21 @@
     },
     {
       "position": 12,
+      "team": "Market Drayton Town",
+      "played": "21",
+      "won": "7",
+      "drawn": "4",
+      "lost": "10",
+      "for": "22",
+      "against": "32",
+      "goalDifference": "-10",
+      "points": "25",
+      "clubUrl": "clubpage.php?id=224",
+      "form": "WWDLWL",
+      "formIncludesCup": false
+    },
+    {
+      "position": 13,
       "team": "Brereton Social",
       "played": "22",
       "won": "6",
@@ -180,21 +195,6 @@
       "points": "24",
       "clubUrl": "clubpage.php?id=459",
       "form": "LWLLWW",
-      "formIncludesCup": false
-    },
-    {
-      "position": 13,
-      "team": "Market Drayton Town",
-      "played": "20",
-      "won": "7",
-      "drawn": "3",
-      "lost": "10",
-      "for": "21",
-      "against": "31",
-      "goalDifference": "-10",
-      "points": "24",
-      "clubUrl": "clubpage.php?id=224",
-      "form": "WWDLWL",
       "formIncludesCup": false
     },
     {
