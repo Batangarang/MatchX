@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T15:15:28.084Z",
+  "scrapedAt": "2026-12-26T15:20:24.182Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,12 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nFoley tries his luck with a fine effort that flies just wide of the far post\n\n@CreweFC \n\n1 0\n\n18 mins",
+      "createdAt": "2026-12-26T15:16:21.000Z",
+      "images": [],
+      "isMatchday": true
     },
     {
       "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nThe ball is crossed low across the edge of the box and there is Foley in the middle of the goal who sweeps it into the top corner, to give The Bach the lead in the 8th minute\n\n@CreweFC \n\n1 0",
@@ -66,12 +72,6 @@
       "images": [
         "https://pbs.twimg.com/media/HZ6tEH1XQAE1ylX.jpg"
       ],
-      "isMatchday": true
-    },
-    {
-      "text": "⚫️⚪️ v🟡🟡\n\nAlsager Town v Sandbach United\n\nFull Time here and The Bach secure the 3 points in the local derby, with goals from Foley, Birchall and Hatton. Scrappy game but The Bach on top for the majority, we stay top and Alsager stay in the bottom 3\n\n@alsagertown_fc \n\n0 3 FT",
-      "createdAt": "2026-12-19T16:53:29.000Z",
-      "images": [],
       "isMatchday": true
     }
   ]
