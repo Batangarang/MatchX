@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T15:50:53.385Z",
+  "generatedAt": "2026-12-26T16:10:51.103Z",
   "fixtureDate": "2026-12-26",
   "kickoff": "15:00",
   "homeTeam": "Sandbach United",
   "awayTeam": "Crewe",
-  "postsUsed": 12,
+  "postsUsed": 13,
   "imagesAnalyzedThisRun": 0,
   "totalImagesAnalyzed": 3,
   "match": {
@@ -17,7 +17,7 @@
     "finalScoreAnnounced": null,
     "halfTimeScoreAnnounced": "1-0",
     "htDiscrepancy": null,
-    "matchStage": "half_time",
+    "matchStage": "second_half",
     "lineups": {
       "home": {
         "players": [
@@ -67,6 +67,11 @@
         "minute": 41,
         "team": "away",
         "player": "Jack Marshall"
+      },
+      {
+        "minute": 50,
+        "team": "away",
+        "player": "Crewe 14"
       }
     ],
     "redCards": [],
@@ -110,23 +115,23 @@
     "roughXG": {
       "firstHalf": {
         "home": 1.2,
-        "away": 0.4,
-        "note": "Sandbach scored early and had another attempt go wide; Crewe had a disallowed goal for offside and a corner scramble"
+        "away": 0.3,
+        "note": "Sandbach scored early with a well-taken finish; Foley also had a shot wide. Crewe had a corner and an offside goal-line decision but limited clear chances."
       },
       "secondHalf": {
-        "home": 0,
-        "away": 0,
-        "note": "No second half data available"
+        "home": 0.5,
+        "away": 0.4,
+        "note": "Limited information from second half; posts only cover up to 50 minutes. Hatton headed over from a free kick for Sandbach."
       },
       "extraTime": {
         "home": 0,
         "away": 0,
-        "note": "Match did not go to extra time"
+        "note": "No extra time played."
       },
       "total": {
-        "home": 1.2,
-        "away": 0.4,
-        "note": "Based on first half only; match reports end at half-time"
+        "home": 1.7,
+        "away": 0.7,
+        "note": "Sandbach dominated; they scored one genuine goal and had further chances. Crewe created limited opportunities."
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -134,22 +139,22 @@
       "firstHalf": {
         "home": 60,
         "away": 40,
-        "note": "Sandbach took early lead and created attempts; Crewe had defensive opportunities and an offside goal"
+        "note": "Sandbach took an early lead through Foley and appeared to control the game, though Crewe had periods of pressure (corner, offside chance)."
       },
       "secondHalf": {
-        "home": 50,
-        "away": 50,
-        "note": "No second half data available"
+        "home": 55,
+        "away": 45,
+        "note": "Limited data from second half (only 50 minutes covered). Posts suggest play continued with both teams involved."
       },
       "extraTime": {
         "home": 50,
         "away": 50,
-        "note": "Match did not go to extra time"
+        "note": "No extra time played."
       },
       "total": {
-        "home": 60,
-        "away": 40,
-        "note": "Based on first half only; match reports end at half-time"
+        "home": 58,
+        "away": 42,
+        "note": "Sandbach (home) appeared to have the upper hand throughout, scoring early and creating more chances, though Crewe remained competitive."
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
     }
