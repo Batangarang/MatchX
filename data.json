@@ -1,26 +1,16 @@
 {
-  "scrapedAt": "2026-12-26T16:01:06.323Z",
+  "scrapedAt": "2026-12-26T17:01:05.083Z",
   "nextFixture": {
-    "date": "Sat 26/12/26",
-    "opposition": "Crewe",
-    "opponentUrl": "clubpage.php?id=591",
-    "homeAway": "H",
+    "date": "Sat 02/01/27",
+    "opposition": "Allscott Heath",
+    "opponentUrl": "clubpage.php?id=816",
+    "homeAway": "A",
     "kickoff": "15:00",
     "score": null,
     "scorers": null,
     "competitionNote": null
   },
   "nextFixtures": [
-    {
-      "date": "Sat 26/12/26",
-      "opposition": "Crewe",
-      "opponentUrl": "clubpage.php?id=591",
-      "homeAway": "H",
-      "kickoff": "15:00",
-      "score": null,
-      "scorers": null,
-      "competitionNote": null
-    },
     {
       "date": "Sat 02/01/27",
       "opposition": "Allscott Heath",
@@ -60,19 +50,39 @@
       "score": null,
       "scorers": null,
       "competitionNote": null
+    },
+    {
+      "date": "Sat 30/01/27",
+      "opposition": "Alsager Town",
+      "opponentUrl": "clubpage.php?id=3",
+      "homeAway": "A",
+      "kickoff": "15:00",
+      "score": null,
+      "scorers": null,
+      "competitionNote": "The Edward Case Cup QF"
     }
   ],
   "lastResult": {
-    "date": "Sat 19/12/26",
-    "opposition": "Alsager Town",
-    "opponentUrl": "clubpage.php?id=3",
-    "homeAway": "A",
+    "date": "Sat 26/12/26",
+    "opposition": "Crewe",
+    "opponentUrl": "clubpage.php?id=591",
+    "homeAway": "H",
     "kickoff": "15:00",
-    "score": "W 3-0",
-    "scorers": "Kyle Foley (31) Matty Birchall (54) Robbie Hatton (90+3p)",
+    "score": "W 2-1",
+    "scorers": "Kyle Foley (8) Matty Birchall (58)",
     "competitionNote": null
   },
   "lastResults": [
+    {
+      "date": "Sat 26/12/26",
+      "opposition": "Crewe",
+      "opponentUrl": "clubpage.php?id=591",
+      "homeAway": "H",
+      "kickoff": "15:00",
+      "score": "W 2-1",
+      "scorers": "Kyle Foley (8) Matty Birchall (58)",
+      "competitionNote": null
+    },
     {
       "date": "Sat 19/12/26",
       "opposition": "Alsager Town",
@@ -91,16 +101,6 @@
       "kickoff": "19:45",
       "score": "W 3-0",
       "scorers": "Matty Birchall (4) Jack Finney (12) Matty Birchall (20)",
-      "competitionNote": null
-    },
-    {
-      "date": "Sat 12/12/26",
-      "opposition": "Barnton",
-      "opponentUrl": "clubpage.php?id=266",
-      "homeAway": "H",
-      "kickoff": "15:00",
-      "score": "W 2-0",
-      "scorers": "Alfie Carmichael (53) Robbie Hatton (71)",
       "competitionNote": null
     }
   ],
@@ -371,8 +371,8 @@
       "opponentUrl": "clubpage.php?id=591",
       "homeAway": "H",
       "kickoff": "15:00",
-      "score": null,
-      "scorers": null,
+      "score": "W 2-1",
+      "scorers": "Kyle Foley (8) Matty Birchall (58)",
       "competitionNote": null
     },
     {

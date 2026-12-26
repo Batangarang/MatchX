@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T16:01:08.982Z",
+  "generatedAt": "2026-12-26T17:01:07.800Z",
   "games": [
     {
       "opponent": "Wednesfield Community",
@@ -72,9 +72,15 @@
       "score": "3-0",
       "attendance": 112,
       "date": "Tue 15/12/26"
+    },
+    {
+      "opponent": "Crewe",
+      "score": "2-1",
+      "attendance": 325,
+      "date": "Sat 26/12/26"
     }
   ],
-  "average": 157,
+  "average": 170,
   "lowest": {
     "opponent": "Brereton Social",
     "score": "3-0",
@@ -82,9 +88,9 @@
     "date": "Tue 15/12/26"
   },
   "highest": {
-    "opponent": "Alsager Town",
-    "score": "6-2",
-    "attendance": 237,
-    "date": "Sat 26/09/26"
+    "opponent": "Crewe",
+    "score": "2-1",
+    "attendance": 325,
+    "date": "Sat 26/12/26"
   }
 }
