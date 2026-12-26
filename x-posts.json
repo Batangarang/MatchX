@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T15:25:25.547Z",
+  "scrapedAt": "2026-12-26T15:30:34.068Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,18 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nElliott Booth gets a yellow for a dreadful challenge on Hatton\n\n@CreweFC \n\n1 0\n\n30 mins",
+      "createdAt": "2026-12-26T15:28:45.000Z",
+      "images": [],
+      "isMatchday": true
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCallum Besford replaces Kieran O’Connell who goes off injured\n\n@CreweFC \n\n1 0",
+      "createdAt": "2026-12-26T15:27:17.000Z",
+      "images": [],
+      "isMatchday": true
     },
     {
       "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCorner Crewe, scramble Booth saves and then it’s cleared by the Bach defence\n\n@CreweFC \n\n1 0\n\n26 mins",
@@ -57,20 +69,6 @@
         "https://pbs.twimg.com/media/HaaTRWhWUAAiGtX.png"
       ],
       "isMatchday": false
-    },
-    {
-      "text": "We hear from Dec and JKD after today’s win. https://t.co/05MQW8I2ab",
-      "createdAt": "2026-12-19T17:28:19.000Z",
-      "images": [],
-      "isMatchday": true
-    },
-    {
-      "text": "Another 3 points, another clean sheet and top of the table for Christmas. https://t.co/TZmv1AKrSX",
-      "createdAt": "2026-12-19T17:10:39.000Z",
-      "images": [
-        "https://pbs.twimg.com/media/HZ6u7MUWIAADQPa.jpg"
-      ],
-      "isMatchday": true
     }
   ]
 }
