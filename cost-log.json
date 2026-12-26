@@ -3201,14 +3201,14 @@
       "aiCostGBP": 0.0072
     },
     {
-      "script": "x-posts",
-      "timestamp": "2026-12-26T16:25:27.985Z",
-      "getxapiCalls": 1,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.0008,
-      "aiCostGBP": 0
+      "script": "matchday-live",
+      "timestamp": "2026-12-26T16:25:42.800Z",
+      "getxapiCalls": 2,
+      "claudeCalls": 1,
+      "inputTokens": 3445,
+      "outputTokens": 1294,
+      "xCostGBP": 0.0015,
+      "aiCostGBP": 0.0074
     }
   ]
 }
