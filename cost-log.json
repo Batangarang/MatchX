@@ -2829,6 +2829,16 @@
       "outputTokens": 0,
       "xCostGBP": 0.0015,
       "aiCostGBP": 0
+    },
+    {
+      "script": "matchday-live",
+      "timestamp": "2026-12-26T14:01:08.078Z",
+      "getxapiCalls": 3,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.0023,
+      "aiCostGBP": 0
     }
   ]
 }
