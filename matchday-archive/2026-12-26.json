@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T15:35:44.227Z",
+  "generatedAt": "2026-12-26T15:41:10.023Z",
   "fixtureDate": "2026-12-26",
   "kickoff": "15:00",
   "homeTeam": "Sandbach United",
   "awayTeam": "Crewe",
-  "postsUsed": 10,
+  "postsUsed": 11,
   "imagesAnalyzedThisRun": 0,
   "totalImagesAnalyzed": 3,
   "match": {
@@ -62,6 +62,11 @@
         "minute": 30,
         "team": "home",
         "player": "Elliott Booth"
+      },
+      {
+        "minute": 41,
+        "team": "away",
+        "player": "Jack Marshall"
       }
     ],
     "redCards": [],
@@ -106,22 +111,22 @@
       "firstHalf": {
         "home": 1.2,
         "away": 0.4,
-        "note": "Sandbach scored in the 8th minute; also had a shot wide at 18 mins. Crewe had a scramble at a corner but no clear chances before the offside flag at 34 mins."
+        "note": "Sandbach scored and had another close effort from Foley; Crewe had a ruled-out goal and a corner scramble"
       },
       "secondHalf": {
         "home": 0,
         "away": 0,
-        "note": "No second-half action reported in posts."
+        "note": "No second-half action reported in posts"
       },
       "extraTime": {
         "home": 0,
         "away": 0,
-        "note": "Match did not go to extra time."
+        "note": "Match did not go to extra time"
       },
       "total": {
         "home": 1.2,
         "away": 0.4,
-        "note": "Limited information from social media; first-half activity only."
+        "note": "Based on first-half activity only; Sandbach's goal and near-miss, Crewe's disallowed attempt and corner"
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -129,22 +134,22 @@
       "firstHalf": {
         "home": 60,
         "away": 40,
-        "note": "Sandbach scored early and had another shot on target. Crewe had a corner and a disallowed goal but limited clear chances."
+        "note": "Sandbach took the lead early and maintained control; Crewe had periods of pressure (corner, disallowed goal) but were largely reactive"
       },
       "secondHalf": {
         "home": 50,
         "away": 50,
-        "note": "No second-half action reported."
+        "note": "No second-half action described in posts"
       },
       "extraTime": {
         "home": 50,
         "away": 50,
-        "note": "Match did not go to extra time."
+        "note": "Match did not go to extra time"
       },
       "total": {
         "home": 60,
         "away": 40,
-        "note": "Sandbach appeared to dominate the opening 34 minutes."
+        "note": "Based on first-half narrative; Sandbach dominated early, Crewe showed some attacking intent but were caught offside"
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
     }
