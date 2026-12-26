@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T14:55:30.384Z",
+  "scrapedAt": "2026-12-26T15:00:51.001Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,12 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nGame underway, come on The Bach!\n\n0 0",
+      "createdAt": "2026-12-26T14:58:44.000Z",
+      "images": [],
+      "isMatchday": true
     },
     {
       "text": "Our Boxing Day line up. https://t.co/OMenldU5Lp",
@@ -63,12 +69,6 @@
     {
       "text": "⚫️⚪️ v🟡🟡\n\nAlsager Town v Sandbach United\n\nGreat move finishes with Hatton hitting the underside of the bar, with Hatton convinced it was over the line, the officials decide otherwise\n\n@alsagertown_fc \n\n0 2",
       "createdAt": "2026-12-19T16:48:48.000Z",
-      "images": [],
-      "isMatchday": true
-    },
-    {
-      "text": "⚫️⚪️ v🟡🟡\n\nAlsager Town v Sandbach United\n\nMason Wilson replaces Matty Birchall\n\n@alsagertown_fc \n\n0 2\n\n88 mins",
-      "createdAt": "2026-12-19T16:45:02.000Z",
       "images": [],
       "isMatchday": true
     }
