@@ -3211,24 +3211,14 @@
       "aiCostGBP": 0.0074
     },
     {
-      "script": "x-posts",
-      "timestamp": "2026-12-26T16:30:33.942Z",
-      "getxapiCalls": 1,
+      "script": "division-posts",
+      "timestamp": "2026-12-26T16:31:14.310Z",
+      "getxapiCalls": 23,
       "claudeCalls": 0,
       "inputTokens": 0,
       "outputTokens": 0,
-      "xCostGBP": 0.0008,
+      "xCostGBP": 0.0173,
       "aiCostGBP": 0
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2026-12-26T16:31:10.395Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 3676,
-      "outputTokens": 1326,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0077
     }
   ]
 }
