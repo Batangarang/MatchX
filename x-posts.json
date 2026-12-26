@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T15:20:24.182Z",
+  "scrapedAt": "2026-12-26T15:25:25.547Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,12 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCorner Crewe, scramble Booth saves and then it’s cleared by the Bach defence\n\n@CreweFC \n\n1 0\n\n26 mins",
+      "createdAt": "2026-12-26T15:25:14.000Z",
+      "images": [],
+      "isMatchday": true
     },
     {
       "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nFoley tries his luck with a fine effort that flies just wide of the far post\n\n@CreweFC \n\n1 0\n\n18 mins",
@@ -63,14 +69,6 @@
       "createdAt": "2026-12-19T17:10:39.000Z",
       "images": [
         "https://pbs.twimg.com/media/HZ6u7MUWIAADQPa.jpg"
-      ],
-      "isMatchday": true
-    },
-    {
-      "text": "3-0 https://t.co/rVa0PoJCNd",
-      "createdAt": "2026-12-19T17:02:31.000Z",
-      "images": [
-        "https://pbs.twimg.com/media/HZ6tEH1XQAE1ylX.jpg"
       ],
       "isMatchday": true
     }
