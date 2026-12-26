@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-26T16:15:34.746Z",
+  "scrapedAt": "2026-12-26T16:20:24.849Z",
   "username": "SandbachFC_1st",
   "posts": [
     {
@@ -9,6 +9,20 @@
         "https://pbs.twimg.com/media/HYaB_xVXgAA1ARP.jpg"
       ],
       "isMatchday": false
+    },
+    {
+      "text": "🔵⚪️ v ⚫️⚪️\n\nSandbach United v Crewe Fc\n\nMitch Nolan replaced by Niall Cope\n\n@CreweFC \n\n2 0\n\n62 mins",
+      "createdAt": "2026-12-26T16:17:57.000Z",
+      "images": [],
+      "isMatchday": true
+    },
+    {
+      "text": "2-0 https://t.co/FBDUb1woV1",
+      "createdAt": "2026-12-26T16:15:50.000Z",
+      "images": [
+        "https://pbs.twimg.com/media/Haelg3JXUAAYUpl.jpg"
+      ],
+      "isMatchday": true
     },
     {
       "text": "🔵⚪️ v ⚫️⚪️\n\nSandbach United v Crewe Fc\n\nAnd its 2 to the Bach as Foley gets clear down the left and unselfishly squares across the box after drawing the keeper and Matty Birchall smashes it into the empty net, get in!!’\n\n@CreweFC \n\n2 0\n\n60 mins",
@@ -49,18 +63,6 @@
     {
       "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nElliott Booth gets a yellow for a dreadful challenge on Hatton\n\n@CreweFC \n\n1 0\n\n30 mins",
       "createdAt": "2026-12-26T15:28:45.000Z",
-      "images": [],
-      "isMatchday": true
-    },
-    {
-      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCallum Besford replaces Kieran O’Connell who goes off injured\n\n@CreweFC \n\n1 0",
-      "createdAt": "2026-12-26T15:27:17.000Z",
-      "images": [],
-      "isMatchday": true
-    },
-    {
-      "text": "Sandbach United v Crewe FC\n\n🔵⚪️ v ⚫️⚪️\n\nCorner Crewe, scramble Booth saves and then it’s cleared by the Bach defence\n\n@CreweFC \n\n1 0\n\n26 mins",
-      "createdAt": "2026-12-26T15:25:14.000Z",
       "images": [],
       "isMatchday": true
     }
