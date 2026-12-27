@@ -2,16 +2,6 @@
   "entries": [
     {
       "script": "division-posts",
-      "timestamp": "2026-11-22T12:01:14.431Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
-      "script": "division-posts",
       "timestamp": "2026-11-22T16:30:56.759Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
@@ -3483,6 +3473,16 @@
     {
       "script": "x-posts",
       "timestamp": "2026-12-27T11:20:26.555Z",
+      "getxapiCalls": 1,
+      "claudeCalls": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "xCostGBP": 0.0008,
+      "aiCostGBP": 0
+    },
+    {
+      "script": "x-posts",
+      "timestamp": "2026-12-27T12:25:26.867Z",
       "getxapiCalls": 1,
       "claudeCalls": 0,
       "inputTokens": 0,
