@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-27T02:01:10.779Z",
+  "scrapedAt": "2026-12-27T03:01:23.679Z",
   "division": "First Division South",
   "standings": [
     {
@@ -44,7 +44,7 @@
       "goalDifference": "24",
       "points": "44",
       "clubUrl": "clubpage.php?id=73",
-      "form": "DWLWWW",
+      "form": "WDWLWW",
       "formIncludesCup": false
     },
     {
@@ -59,7 +59,7 @@
       "goalDifference": "23",
       "points": "42",
       "clubUrl": "clubpage.php?id=182",
-      "form": "DWWLWL",
+      "form": "WDWWLW",
       "formIncludesCup": false
     },
     {
@@ -74,7 +74,7 @@
       "goalDifference": "25",
       "points": "41",
       "clubUrl": "clubpage.php?id=30",
-      "form": "WWWDLW",
+      "form": "LWWWDL",
       "formIncludesCup": false
     },
     {
@@ -89,7 +89,7 @@
       "goalDifference": "24",
       "points": "41",
       "clubUrl": "clubpage.php?id=355",
-      "form": "WDWWDW",
+      "form": "LWDWWD",
       "formIncludesCup": false
     },
     {
@@ -119,7 +119,7 @@
       "goalDifference": "5",
       "points": "30",
       "clubUrl": "clubpage.php?id=635",
-      "form": "WLWLWW",
+      "form": "WWLWLW",
       "formIncludesCup": false
     },
     {
@@ -149,7 +149,7 @@
       "goalDifference": "-7",
       "points": "29",
       "clubUrl": "clubpage.php?id=792",
-      "form": "WDWDLW",
+      "form": "DWDWDL",
       "formIncludesCup": false
     },
     {
@@ -179,7 +179,7 @@
       "goalDifference": "-10",
       "points": "25",
       "clubUrl": "clubpage.php?id=224",
-      "form": "WWDLWL",
+      "form": "DWWDLW",
       "formIncludesCup": false
     },
     {
@@ -194,7 +194,7 @@
       "goalDifference": "-8",
       "points": "24",
       "clubUrl": "clubpage.php?id=459",
-      "form": "LWLLWW",
+      "form": "LLWLLW",
       "formIncludesCup": false
     },
     {
@@ -209,7 +209,7 @@
       "goalDifference": "-12",
       "points": "22",
       "clubUrl": "clubpage.php?id=591",
-      "form": "LDWWLL",
+      "form": "LLDWWL",
       "formIncludesCup": false
     },
     {
@@ -254,7 +254,7 @@
       "goalDifference": "-28",
       "points": "19",
       "clubUrl": "clubpage.php?id=191",
-      "form": "LLLLLD",
+      "form": "WLLLLL",
       "formIncludesCup": false
     },
     {
@@ -284,7 +284,7 @@
       "goalDifference": "-51",
       "points": "10",
       "clubUrl": "clubpage.php?id=881",
-      "form": "LLLLWL",
+      "form": "LLLLLW",
       "formIncludesCup": false
     },
     {
