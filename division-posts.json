@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:02:46.039Z",
-  "sinceDate": "2026-12-21T18:01:00.772Z",
+  "generatedAt": "2026-12-28T18:03:05.233Z",
+  "sinceDate": "2026-12-21T18:00:56.319Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -452,7 +452,8 @@
             "https://pbs.twimg.com/media/HaPVeHpWgAImRp5.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @NewMillsFC: Please try again shortly."
     },
     {
       "name": "Stafford Town",
@@ -703,8 +704,7 @@
             "https://pbs.twimg.com/media/HaIjPjMWQAAl9c7.jpg"
           ]
         }
-      ],
-      "error": "GetXAPI error for @crewefc: Please try again shortly."
+      ]
     },
     {
       "name": "Widnes Town",
@@ -714,8 +714,7 @@
     {
       "name": "Wednesfield Community",
       "handle": "WednesfieldCFC",
-      "posts": [],
-      "error": "GetXAPI error for @WednesfieldCFC: Please try again shortly."
+      "posts": []
     },
     {
       "name": "Alsager Town",
@@ -1499,13 +1498,6 @@
       "handle": "MDTFC",
       "posts": [
         {
-          "text": "Here is Assistant Manager Sam Goldens reflection on Saturdays game and a look ahead to January 🔴⚪️ https://t.co/Kdvmx76o8q",
-          "createdAt": "2026-12-28T16:57:46.000Z",
-          "images": [
-            "https://pbs.twimg.com/media/HapCQ9VXoAAp1nT.jpg"
-          ]
-        },
-        {
           "text": "🔴⚪️ FIRST HOME GAME OF 2027! ⚪️🔴\n\nYour first opportunity to get behind the Gingerbread Men in 2027!\n\nOn Saturday 2nd January, we welcome high-flying @AFCBridgnorth to the Balufab Stadium for another big Derby Day clash!\n\nThe support you gave us throughout 2026 was nothing short of incredible, and we want to start the New Year in exactly the same way.\n\nFollowing an unbeaten December, the management team and players will be looking to carry that momentum into January and keep this fantastic run going.\n\nADMISSION\n\n* Adults £5\n* Concessions £3\n* U16s £1\n\nLet’s start 2027 together. Bring your family, bring your friends and get yourselves down to the Balufab Stadium for a 3pm Kick Off. \n\nAs always our Club Shop will be open to purchase all your memorabilia - home shirts, away shirts, hats, gloves, footballs and much more. See Korin for sizes or any help you may need. \n\nRaffle - suport the club and get involved in the half time draw. Neil will be walking around the ground during the first half. He may even throw in a joke or 2 on his way round. \n\nBar & Food kiosk will also be open. Cash or card. \n \nWe look forward to welcoming you all.\n\nUP THE DRAYTON! 🔴⚪️",
           "createdAt": "2026-12-28T13:16:16.000Z",
           "images": [
@@ -1721,7 +1713,8 @@
             "https://pbs.twimg.com/media/HaFRWkTXAAEdWa7.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @MDTFC: Please try again shortly."
     },
     {
       "name": "Shawbury United",
