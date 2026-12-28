@@ -3682,12 +3682,12 @@
     },
     {
       "script": "division-posts",
-      "timestamp": "2026-12-28T13:31:19.502Z",
-      "getxapiCalls": 23,
+      "timestamp": "2026-12-28T13:31:39.940Z",
+      "getxapiCalls": 26,
       "claudeCalls": 0,
       "inputTokens": 0,
       "outputTokens": 0,
-      "xCostGBP": 0.0173,
+      "xCostGBP": 0.0195,
       "aiCostGBP": 0
     }
   ]
