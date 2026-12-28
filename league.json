@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-28T17:01:26.790Z",
+  "scrapedAt": "2026-12-28T18:01:17.088Z",
   "division": "First Division South",
   "standings": [
     {
@@ -95,14 +95,14 @@
     {
       "position": 7,
       "team": "Barnton",
-      "played": "18",
-      "won": "11",
+      "played": "19",
+      "won": "12",
       "drawn": "4",
       "lost": "3",
-      "for": "43",
+      "for": "48",
       "against": "20",
-      "goalDifference": "23",
-      "points": "37",
+      "goalDifference": "28",
+      "points": "40",
       "clubUrl": "clubpage.php?id=266",
       "form": "WLWWWW",
       "formIncludesCup": false
@@ -290,13 +290,13 @@
     {
       "position": 20,
       "team": "Widnes Town",
-      "played": "19",
+      "played": "20",
       "won": "1",
       "drawn": "6",
-      "lost": "12",
+      "lost": "13",
       "for": "16",
-      "against": "58",
-      "goalDifference": "-42",
+      "against": "63",
+      "goalDifference": "-47",
       "points": "9",
       "clubUrl": "clubpage.php?id=868",
       "form": "DLLLLD",
