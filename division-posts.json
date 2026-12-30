@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T05:31:05.431Z",
-  "sinceDate": "2026-12-23T05:30:49.870Z",
+  "generatedAt": "2026-12-30T10:02:28.150Z",
+  "sinceDate": "2026-12-23T10:00:58.620Z",
   "clubs": [
     {
       "name": "Sandbach United",
@@ -166,6 +166,13 @@
       "name": "Eccleshall",
       "handle": "EccleshallFC",
       "posts": [
+        {
+          "text": "🚨 IT’S MATCHDAY!🚨\n\nFor the final time in 2026, Eccleshall FC are in action as we make the trip to Barnton this evening!\n\nLet’s get behind the team and hopefully bring three points home to round off the year in style.\n\n🆚 Barnton FC\n📅 Wednesday 30th December\n⏰ 7:45pm kick-off\n🚗 The Creative Hut Stadium, CW8 4LH\n\nTravelling to support us? Have a safe journey!\n\nCan’t make it? Follow our X account for live match updates throughout the evening.\n\n🦅💙\n\n#EccleshallFC #NWCFL #nonleaguefootball",
+          "createdAt": "2026-12-30T09:05:00.000Z",
+          "images": [
+            "https://pbs.twimg.com/media/HaxpQ9AW0AASVuQ.jpg"
+          ]
+        },
         {
           "text": "MATCH REPORT: MATCH REPORT | Stafford Town  3–0 Eccleshall #Pitchero\nhttps://www.eccleshallfc.co.uk/teams/171349/match-centre/1-20008373/report?utm_campaign=match_report&utm_medium=post&utm_source=twitter https://t.co/BlrITXZMon",
           "createdAt": "2026-12-29T19:00:52.000Z",
@@ -385,13 +392,6 @@
           "text": "🎄 MERRY CHRISTMAS FROM ECCLESHALL FC! 🎄\n\nFrom our players, management team, committee and wonderful volunteers, we would like to wish all our supporters, sponsors and the wider Eccleshall community a very Merry Christmas!\n\nThank you to everyone who has supported us throughout 2026, whether you've cheered us on from the stands, volunteered your time or supported us behind the scenes. You are all part of what makes our club so special.\n\nEnjoy the festivities, spend time with your loved ones and have a wonderful Christmas. 🎅\n\nWith love from the Eccleshall FC family. \n\n🦅💙\n\n#EccleshallFC #NWCFL #nonleaguefootball #MerryChristmas",
           "createdAt": "2026-12-24T08:01:19.000Z",
           "images": []
-        },
-        {
-          "text": "🎄⚽ BOXING DAY FOOTBALL! ⚽🎄\n\nThe festive football continues as Eccleshall FC make the short trip to Stafford Town for a Boxing Day local derby!\n\nGet out of the house, walk off that Christmas dinner and get behind the lads as we look to keep our winning run going. \n\n🆚 Stafford Town \n📅 Saturday 26th December \n⏰ 1pm kick-off \n📍 Evans Park, ST16 3TL\n\n🎟️ Admission\nAdults: £7 |  Concessions: £5 | U16s: Free\n\nLet's get as many Eccleshall supporters there as possible and make some noise for the team!\n\n🦅💙\n\n#EccleshallFC #NWCFL #nonleaguefootball #BoxingDayFootball #LocalDerby",
-          "createdAt": "2026-12-23T09:02:21.000Z",
-          "images": [
-            "https://pbs.twimg.com/media/HaNlh2dXgAAEpfC.jpg"
-          ]
         }
       ]
     },
@@ -399,6 +399,13 @@
       "name": "New Mills",
       "handle": "NewMillsFC",
       "posts": [
+        {
+          "text": "Lots of football to watch during January at Church Lane \n\nYour support is what keeps this great club going and it’s very much appreciated 🥰🤝⚽️\n\nWe will hopefully see you in the new year  \n\n#UptheMillers https://t.co/gityYwXqBA",
+          "createdAt": "2026-12-30T08:44:19.000Z",
+          "images": [
+            "https://pbs.twimg.com/media/HaxkhsHXoAA6a26.jpg"
+          ]
+        },
         {
           "text": "We still have plenty of opportunities to get involved with our great club \n\nFor more information, please contact us 🤝⚽️ https://t.co/BojJm1PBsK",
           "createdAt": "2026-12-29T21:20:45.000Z",
@@ -703,7 +710,8 @@
             "https://pbs.twimg.com/media/HaUYy20WcAESgKz.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @crewefc: Please try again shortly."
     },
     {
       "name": "Widnes Town",
@@ -884,11 +892,6 @@
           "images": [
             "https://pbs.twimg.com/media/HaNzBgtWQAAUin6.jpg"
           ]
-        },
-        {
-          "text": "New Facebook page, please follow https://www.facebook.com/share/1JpoHmyoFF/?mibextid=wwXIfr",
-          "createdAt": "2026-12-23T08:07:14.000Z",
-          "images": []
         }
       ]
     },
@@ -1177,7 +1180,8 @@
             "https://pbs.twimg.com/media/HaTMCXnW4AA4Svo.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @AFCBridgnorth: Please try again shortly."
     },
     {
       "name": "Brereton Social",
@@ -1308,7 +1312,8 @@
             "https://pbs.twimg.com/media/HaOiLwcWUAAsjWT.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @CheadleNomads: Please try again shortly."
     },
     {
       "name": "Dawley Town",
@@ -1742,7 +1747,8 @@
             "https://pbs.twimg.com/media/HadHTaKWsAAdkLG.jpg"
           ]
         }
-      ]
+      ],
+      "error": "GetXAPI error for @shawburyutd: Please try again shortly."
     },
     {
       "name": "Wolverhampton Casuals",
