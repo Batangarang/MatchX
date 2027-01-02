@@ -1,17 +1,22 @@
 {
-  "generatedAt": "2027-01-02T13:31:02.371Z",
+  "generatedAt": "2027-01-02T14:11:14.233Z",
   "fixtureDate": "2027-01-02",
   "kickoff": "15:00",
   "homeTeam": "Allscott Heath",
   "awayTeam": "Sandbach United",
-  "postsUsed": 1,
+  "postsUsed": 2,
   "imagesAnalyzedThisRun": 1,
-  "totalImagesAnalyzed": 1,
+  "totalImagesAnalyzed": 2,
   "match": {
     "score": null,
-    "scoreEvidence": null,
+    "scoreSource": "none",
+    "scoreConfirmed": false,
+    "feedScore": null,
+    "scoreDiscrepancy": null,
+    "unconfirmedGoals": [],
     "finalScoreAnnounced": null,
     "halfTimeScoreAnnounced": null,
+    "htDiscrepancy": null,
     "matchStage": "scheduled",
     "lineups": {
       "home": {
@@ -21,8 +26,26 @@
         "officials": []
       },
       "away": {
-        "players": [],
-        "substitutes": [],
+        "players": [
+          "1. Sam Booth",
+          "2. Oliver Ford",
+          "3. Callum Besford",
+          "4. Saul Shotton",
+          "5. Jack Finney",
+          "6. Stanley Tatters",
+          "7. Matthew Birchall",
+          "8. Mitch Nolan",
+          "9. Alfie Carmichael",
+          "10. Robbie Hatton",
+          "11. Kyle Foley"
+        ],
+        "substitutes": [
+          "Max Williams",
+          "Jake Pollard",
+          "Mason Wilson",
+          "Joe Bevan",
+          "Josh Klien Davies"
+        ],
         "manager": null,
         "officials": []
       }
@@ -51,22 +74,22 @@
       "firstHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match data available; only pre-match announcement post present."
+        "note": "No match events recorded"
       },
       "secondHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match data available."
+        "note": "No match events recorded"
       },
       "extraTime": {
         "home": 0,
         "away": 0,
-        "note": "Match did not go to extra time."
+        "note": "No extra time played"
       },
       "total": {
         "home": 0,
         "away": 0,
-        "note": "No match data available; only pre-match announcement post present."
+        "note": "Only pre-match posts available"
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -74,30 +97,24 @@
       "firstHalf": {
         "home": 50,
         "away": 50,
-        "note": "No match data available; only pre-match announcement post present."
+        "note": "No match events recorded"
       },
       "secondHalf": {
         "home": 50,
         "away": 50,
-        "note": "No match data available."
+        "note": "No match events recorded"
       },
       "extraTime": {
         "home": 50,
         "away": 50,
-        "note": "Match did not go to extra time."
+        "note": "No extra time played"
       },
       "total": {
         "home": 50,
         "away": 50,
-        "note": "No match data available; only pre-match announcement post present."
+        "note": "Only pre-match posts available"
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
-    },
-    "unconfirmedGoals": [],
-    "scoreSource": "none",
-    "scoreConfirmed": false,
-    "feedScore": null,
-    "scoreDiscrepancy": null,
-    "htDiscrepancy": null
+    }
   }
 }
