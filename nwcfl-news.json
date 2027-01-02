@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2027-01-01T15:30:27.753Z",
+  "generatedAt": "2027-01-02T11:15:23.560Z",
   "articles": [
+    {
+      "id": "10341",
+      "title": "",
+      "meta": "",
+      "body": "",
+      "url": "https://www.nwcfl.com/news-articles.php?id=10341",
+      "scrapedAt": "2027-01-02T11:15:23.559Z"
+    },
     {
       "id": "10340",
       "title": "",
@@ -152,14 +160,6 @@
       "body": "",
       "url": "https://www.nwcfl.com/news-articles.php?id=6359",
       "scrapedAt": "2026-12-26T22:20:26.826Z"
-    },
-    {
-      "id": "7244",
-      "title": "",
-      "meta": "",
-      "body": "",
-      "url": "https://www.nwcfl.com/news-articles.php?id=7244",
-      "scrapedAt": "2026-12-26T22:20:26.692Z"
     }
   ]
 }
