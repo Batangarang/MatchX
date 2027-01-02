@@ -4512,13 +4512,23 @@
     },
     {
       "script": "division-posts",
-      "timestamp": "2027-01-02T00:01:07.120Z",
+      "timestamp": "2027-01-02T00:01:11.766Z",
       "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
       "outputTokens": 0,
       "xCostGBP": 0.015,
       "aiCostGBP": 0
+    },
+    {
+      "script": "recap-preview",
+      "timestamp": "2027-01-02T00:01:17.566Z",
+      "getxapiCalls": 0,
+      "claudeCalls": 1,
+      "inputTokens": 2879,
+      "outputTokens": 500,
+      "xCostGBP": 0,
+      "aiCostGBP": 0.004
     }
   ]
 }
