@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "script": "division-posts",
-      "timestamp": "2026-11-28T15:30:57.512Z",
-      "getxapiCalls": 20,
-      "claudeCalls": 0,
-      "inputTokens": 0,
-      "outputTokens": 0,
-      "xCostGBP": 0.015,
-      "aiCostGBP": 0
-    },
-    {
       "script": "recap-recap",
       "timestamp": "2026-11-28T17:30:50.476Z",
       "getxapiCalls": 0,
@@ -4949,6 +4939,16 @@
       "outputTokens": 0,
       "xCostGBP": 0.0008,
       "aiCostGBP": 0
+    },
+    {
+      "script": "matchday-live",
+      "timestamp": "2027-01-02T15:31:02.897Z",
+      "getxapiCalls": 2,
+      "claudeCalls": 1,
+      "inputTokens": 4245,
+      "outputTokens": 798,
+      "xCostGBP": 0.0015,
+      "aiCostGBP": 0.0062
     }
   ]
 }

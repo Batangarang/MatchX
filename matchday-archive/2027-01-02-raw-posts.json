@@ -108,5 +108,41 @@
     "side": "away",
     "handle": "SandbachFC_1st",
     "isDuplicateCommentary": false
+  },
+  {
+    "text": "28': Goal for Sandbach United\n#ALLSAN #Pitchero https://t.co/KsZqTvCI1q",
+    "createdAt": "2027-01-02T15:29:02.000Z",
+    "images": [
+      "https://pbs.twimg.com/media/HbCd7kBWoAAP-oS.jpg"
+    ],
+    "side": "home",
+    "handle": "AllscottHeathFC",
+    "isDuplicateCommentary": false
+  },
+  {
+    "text": "1-0 https://t.co/97rf0H29D7",
+    "createdAt": "2027-01-02T15:29:22.000Z",
+    "images": [
+      "https://pbs.twimg.com/media/HbCeAQdXUAAEbxa.jpg"
+    ],
+    "side": "away",
+    "handle": "SandbachFC_1st",
+    "isDuplicateCommentary": false
+  },
+  {
+    "text": "26”⏱️ | Goal for Sandbach. #7 taps in.\n\nAllscott 0-1 Sandbach",
+    "createdAt": "2027-01-02T15:29:46.000Z",
+    "images": [],
+    "side": "home",
+    "handle": "AllscottHeathFC",
+    "isDuplicateCommentary": false
+  },
+  {
+    "text": "🟢🟢 v 🟡🟡\n\nAllscott Heath v Sandbach United\n\nBirchall shoots from distance, the keeper can’t keep hold of it and there is Kyle on hand to put the rebound in, get in The Bach!\n\n@AllscottHeathFC \n\n1 0\n\n25 mins",
+    "createdAt": "2027-01-02T15:29:48.000Z",
+    "images": [],
+    "side": "away",
+    "handle": "SandbachFC_1st",
+    "isDuplicateCommentary": false
   }
 ]
