@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2027-01-02T15:15:51.928Z",
+  "generatedAt": "2027-01-02T15:20:47.360Z",
   "fixtureDate": "2027-01-02",
   "kickoff": "15:00",
   "homeTeam": "Allscott Heath",
   "awayTeam": "Sandbach United",
-  "postsUsed": 11,
+  "postsUsed": 12,
   "imagesAnalyzedThisRun": 0,
   "totalImagesAnalyzed": 3,
   "match": {
@@ -21,7 +21,8 @@
     "lineups": {
       "home": {
         "players": [
-          "1. Kian Parsons"
+          "Kian Parsons",
+          "George Cross"
         ],
         "substitutes": [
           "12. Josh Taylor",
@@ -35,7 +36,10 @@
       },
       "away": {
         "players": [
-          "1. Sam Booth"
+          "Sam Booth",
+          "Callum Bedford",
+          "Ollie Ford",
+          "Joe Bev"
         ],
         "substitutes": [
           "Max Williams",
@@ -59,6 +63,18 @@
         "team": "away",
         "player": "Greg",
         "note": "Recovering from injury; Sam Booth in goal"
+      },
+      {
+        "minute": null,
+        "team": "away",
+        "player": "Jacob Vernon",
+        "note": "Replaced by Callum Bedford in starting XI"
+      },
+      {
+        "minute": null,
+        "team": "away",
+        "player": "Kieran O'Connell",
+        "note": "Replaced by Ollie Ford in starting XI"
       }
     ],
     "addedTime": {
@@ -77,14 +93,14 @@
     },
     "roughXG": {
       "firstHalf": {
-        "home": 0.5,
-        "away": 0.6,
-        "note": "George Cross shot wide (4'), Alfie one-on-one saved (11'). Birchall shot wide for Sandbach early (6'). Both sides had clear chances but no clinical finishing evident."
+        "home": 0.3,
+        "away": 0.4,
+        "note": "George Cross shot wide; long throw chance hit side netting for Allscott. Alfie one-on-one save for Sandbach; Birchall chance wide. Mostly half-chances, limited quality."
       },
       "secondHalf": {
         "home": 0,
         "away": 0,
-        "note": "No shots reported in second half posts"
+        "note": "No data available"
       },
       "extraTime": {
         "home": 0,
@@ -92,9 +108,9 @@
         "note": "Match did not go to extra time"
       },
       "total": {
-        "home": 0.5,
-        "away": 0.6,
-        "note": "Early chances for both sides but neither converted. Roughly even attacking threat in opening 11 minutes before posts end."
+        "home": 0.3,
+        "away": 0.4,
+        "note": "Early open play, end-to-end with half-chances for both sides"
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -102,12 +118,12 @@
       "firstHalf": {
         "home": 50,
         "away": 50,
-        "note": "Both sides had early chances. Allscott had long throw threat and shots from Cross; Sandbach had Birchall and Alfie one-on-one. Even contest in opening stages."
+        "note": "Posts describe 'even start', 'end to end', and 'very end to end' play with chances for both sides"
       },
       "secondHalf": {
         "home": 50,
         "away": 50,
-        "note": "No posts available describing second half"
+        "note": "No data available"
       },
       "extraTime": {
         "home": 50,
@@ -117,7 +133,7 @@
       "total": {
         "home": 50,
         "away": 50,
-        "note": "Limited evidence but early play appears balanced with chances for both teams"
+        "note": "Balanced opening 15 minutes with no clear dominance"
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
     }
