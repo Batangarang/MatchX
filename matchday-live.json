@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-02T14:30:59.161Z",
+  "generatedAt": "2027-01-02T15:05:43.949Z",
   "fixtureDate": "2027-01-02",
   "kickoff": "15:00",
   "homeTeam": "Allscott Heath",
   "awayTeam": "Sandbach United",
-  "postsUsed": 3,
-  "imagesAnalyzedThisRun": 0,
-  "totalImagesAnalyzed": 2,
+  "postsUsed": 6,
+  "imagesAnalyzedThisRun": 1,
+  "totalImagesAnalyzed": 3,
   "match": {
     "score": null,
     "scoreSource": "none",
@@ -17,11 +17,29 @@
     "finalScoreAnnounced": null,
     "halfTimeScoreAnnounced": null,
     "htDiscrepancy": null,
-    "matchStage": "scheduled",
+    "matchStage": "first_half",
     "lineups": {
       "home": {
-        "players": [],
-        "substitutes": [],
+        "players": [
+          "1. Kian Parsons",
+          "2. Alfie Bonas",
+          "3. Jack Davies",
+          "4. Alex Harrison",
+          "5. Edan Sears",
+          "6. Carl Rogers",
+          "7. George Cross",
+          "8. Jacob Welch",
+          "9. Ben Davies",
+          "10. Kian Newnes",
+          "11. Ben Summers"
+        ],
+        "substitutes": [
+          "12. Josh Taylor",
+          "14. Ryan McCay",
+          "15. Matty Gritton",
+          "17. Ethan O'Toole",
+          "19. Liam Parkinson"
+        ],
         "manager": null,
         "officials": []
       },
@@ -71,22 +89,22 @@
       "firstHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match events reported yet"
+        "note": "Match only just started; no shooting information available."
       },
       "secondHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match events reported yet"
+        "note": "Match still in first half."
       },
       "extraTime": {
         "home": 0,
         "away": 0,
-        "note": "No extra time played"
+        "note": "No extra time."
       },
       "total": {
         "home": 0,
         "away": 0,
-        "note": "No match events reported yet"
+        "note": "Match only just started; no shooting information available."
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -94,22 +112,22 @@
       "firstHalf": {
         "home": 50,
         "away": 50,
-        "note": "Match not yet started"
+        "note": "Match only just started; no information available on possession or control."
       },
       "secondHalf": {
         "home": 50,
         "away": 50,
-        "note": "Match not yet started"
+        "note": "Match still in first half."
       },
       "extraTime": {
         "home": 50,
         "away": 50,
-        "note": "No extra time played"
+        "note": "No extra time."
       },
       "total": {
         "home": 50,
         "away": 50,
-        "note": "Match not yet started"
+        "note": "Match only just started; no information available on possession or control."
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
     }
