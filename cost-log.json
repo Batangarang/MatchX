@@ -4761,34 +4761,14 @@
       "aiCostGBP": 0
     },
     {
-      "script": "x-posts",
-      "timestamp": "2027-01-02T14:30:34.028Z",
-      "getxapiCalls": 1,
+      "script": "division-posts",
+      "timestamp": "2027-01-02T14:31:00.069Z",
+      "getxapiCalls": 20,
       "claudeCalls": 0,
       "inputTokens": 0,
       "outputTokens": 0,
-      "xCostGBP": 0.0008,
+      "xCostGBP": 0.015,
       "aiCostGBP": 0
-    },
-    {
-      "script": "x-insights",
-      "timestamp": "2027-01-02T14:30:36.585Z",
-      "getxapiCalls": 0,
-      "claudeCalls": 1,
-      "inputTokens": 359,
-      "outputTokens": 100,
-      "xCostGBP": 0,
-      "aiCostGBP": 0.0006
-    },
-    {
-      "script": "matchday-live",
-      "timestamp": "2027-01-02T14:30:59.163Z",
-      "getxapiCalls": 2,
-      "claudeCalls": 1,
-      "inputTokens": 2043,
-      "outputTokens": 734,
-      "xCostGBP": 0.0015,
-      "aiCostGBP": 0.0043
     }
   ]
 }
