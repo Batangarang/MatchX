@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-02T14:11:14.233Z",
+  "generatedAt": "2027-01-02T14:30:59.161Z",
   "fixtureDate": "2027-01-02",
   "kickoff": "15:00",
   "homeTeam": "Allscott Heath",
   "awayTeam": "Sandbach United",
-  "postsUsed": 2,
-  "imagesAnalyzedThisRun": 1,
+  "postsUsed": 3,
+  "imagesAnalyzedThisRun": 0,
   "totalImagesAnalyzed": 2,
   "match": {
     "score": null,
@@ -27,17 +27,7 @@
       },
       "away": {
         "players": [
-          "1. Sam Booth",
-          "2. Oliver Ford",
-          "3. Callum Besford",
-          "4. Saul Shotton",
-          "5. Jack Finney",
-          "6. Stanley Tatters",
-          "7. Matthew Birchall",
-          "8. Mitch Nolan",
-          "9. Alfie Carmichael",
-          "10. Robbie Hatton",
-          "11. Kyle Foley"
+          "Joe Bev"
         ],
         "substitutes": [
           "Max Williams",
@@ -55,7 +45,14 @@
     "redCards": [],
     "substitutions": [],
     "sinBins": [],
-    "injuries": [],
+    "injuries": [
+      {
+        "minute": null,
+        "team": "away",
+        "player": "Greg",
+        "note": "Recovering from injury; Sam Booth in goal"
+      }
+    ],
     "addedTime": {
       "firstHalf": null,
       "secondHalf": null
@@ -74,12 +71,12 @@
       "firstHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match events recorded"
+        "note": "No match events reported yet"
       },
       "secondHalf": {
         "home": 0,
         "away": 0,
-        "note": "No match events recorded"
+        "note": "No match events reported yet"
       },
       "extraTime": {
         "home": 0,
@@ -89,7 +86,7 @@
       "total": {
         "home": 0,
         "away": 0,
-        "note": "Only pre-match posts available"
+        "note": "No match events reported yet"
       },
       "disclaimer": "Rough estimate inferred from social media commentary, not real shot data — not an accurate xG figure."
     },
@@ -97,12 +94,12 @@
       "firstHalf": {
         "home": 50,
         "away": 50,
-        "note": "No match events recorded"
+        "note": "Match not yet started"
       },
       "secondHalf": {
         "home": 50,
         "away": 50,
-        "note": "No match events recorded"
+        "note": "Match not yet started"
       },
       "extraTime": {
         "home": 50,
@@ -112,7 +109,7 @@
       "total": {
         "home": 50,
         "away": 50,
-        "note": "Only pre-match posts available"
+        "note": "Match not yet started"
       },
       "disclaimer": "Inferred from tone/content of posts only, not real possession or shot data."
     }
